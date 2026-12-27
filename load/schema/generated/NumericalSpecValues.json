@@ -1,0 +1,1534 @@
+[
+  {
+    "spec_id": "DigiKey_689",
+    "spec_name": "코어 크기",
+    "spec_values": [
+      "8비트",
+      "32비트 이중 코어",
+      "32비트"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_143",
+    "spec_name": "속도",
+    "spec_values": [
+      "32MHz",
+      "12MHz",
+      "10MHz",
+      "20MHz",
+      "16MHz",
+      "4MHz",
+      "133MHz",
+      "150MHz"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2208",
+    "spec_name": "I/O 개수",
+    "spec_values": [
+      "5",
+      "4",
+      "6",
+      "17",
+      "3",
+      "12",
+      "30",
+      "18",
+      "11",
+      "16",
+      "27",
+      "21",
+      "96",
+      "97",
+      "195",
+      "71",
+      "73",
+      "39",
+      "78"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_155",
+    "spec_name": "프로그램 메모리 크기",
+    "spec_values": [
+      "3.5KB(2K x 14)",
+      "512B(256 x 16)",
+      "1KB(512 x 16)",
+      "4KB(4K x 8)",
+      "2KB(2K x 8)",
+      "14KB(8K x 14)",
+      "384B(256 x 12)",
+      "768B(512 x 12)",
+      "896B(512 x 14)",
+      "1.75KB(1K x 14)",
+      "-",
+      "16KB(16K x 8)",
+      "8KB(8K x 8)",
+      "2KB(1K x 16)",
+      "1.5KB(1K x 12)",
+      "4KB(2K x 16)"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_291",
+    "spec_name": "EEPROM 크기",
+    "spec_values": [
+      "-",
+      "128 x 8",
+      "64 x 8",
+      "256 x 8"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_156",
+    "spec_name": "RAM 크기",
+    "spec_values": [
+      "256 x 8",
+      "32 x 8",
+      "128 x 8",
+      "1K x 8",
+      "16 x 8",
+      "24 x 8",
+      "64 x 8",
+      "264K x 8",
+      "25 x 8",
+      "512 x 8",
+      "2K x 8",
+      "67 x 8",
+      "520 x 8"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_1112",
+    "spec_name": "전압 - 공급(Vcc/Vdd)",
+    "spec_values": [
+      "1.8V ~ 5.5V",
+      "2.7V ~ 5.5V",
+      "2V ~ 5.5V",
+      "2.3V ~ 5.5V",
+      "1.8V ~ 3.3V",
+      "2.95V ~ 5.5V",
+      "1.8V ~ 3.6V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_519",
+    "spec_name": "데이터 컨버터",
+    "spec_values": [
+      "A/D 5/2x10b",
+      "-",
+      "A/D 4x8b",
+      "A/D 6x10b",
+      "A/D 12/2x10b",
+      "A/D 10x10b",
+      "A/D 3x8b",
+      "A/D 10x10b; D/A 1x8b",
+      "A/D 4x10b; D/A 1x5b",
+      "A/D 4x10b",
+      "A/D 4x12b SAR",
+      "A/D 12x10b",
+      "A/D 12x10b; D/A 1x8b",
+      "A/D 8x10b",
+      "A/D 14x10b; D/A 3x8b",
+      "A/D 20x10b; D/A 3x8b",
+      "A/D 5x10b; D/A 1x5b",
+      "A/D 5x10b",
+      "A/D 11x10b; D/A 1x5b",
+      "A/D 4x12b"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_252",
+    "spec_name": "작동 온도",
+    "spec_values": [
+      "-40°C ~ 85°C(TA)",
+      "-40°C ~ 125°C(TA)",
+      "-40°C ~ 105°C(TA)",
+      "-40°C ~ 85°C(TC)",
+      "-40°C ~ 85°C",
+      "-40°C ~ 125°C",
+      "-20°C ~ 125°C(TJ)",
+      "-40°C ~ 125°C(TJ)",
+      "0°C ~ 125°C",
+      "-40°C ~ 150°C",
+      "-40°C ~ 105°C(TJ)",
+      "0°C ~ 70°C",
+      "-40°C ~ 105°C",
+      "-25°C ~ 85°C(TA)",
+      "0°C ~ 70°C(TA)",
+      "0°C ~ 85°C(TJ)",
+      "-40°C ~ 100°C(TJ)",
+      "-40°C ~ 150°C(TJ)"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_1065",
+    "spec_name": "조정기 개수",
+    "spec_values": [
+      "1"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_573",
+    "spec_name": "전압 - 입력(최대)",
+    "spec_values": [
+      "5.5V",
+      "30V",
+      "15V",
+      "6V",
+      "13.2V",
+      "40V",
+      "20V",
+      "38V",
+      "36V",
+      "18V",
+      "17V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_1779",
+    "spec_name": "전압 - 출력(최소/고정)",
+    "spec_values": [
+      "3.3V",
+      "5V",
+      "1.8V",
+      "0.8V",
+      "1.2V",
+      "0.6V",
+      "1.25V",
+      "1V",
+      "0.768V",
+      "3.6V",
+      "0.81V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_1429",
+    "spec_name": "전압 - 출력(최대)",
+    "spec_values": [
+      "-",
+      "5.5V",
+      "5V",
+      "37V",
+      "32V",
+      "3.6V",
+      "36V",
+      "7V",
+      "10V",
+      "15V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2065",
+    "spec_name": "전압 드롭아웃(최대)",
+    "spec_values": [
+      "0.2V @ 150mA",
+      "1.8V @ 100mA(통상)",
+      "0.225V @ 300mA",
+      "0.38V @ 300mA",
+      "0.31V @ 150mA",
+      "1.3V @ 800mA",
+      "0.3V @ 300mA",
+      "0.5V @ 500mA",
+      "0.5V @ 300mA",
+      "0.7V @ 600mA",
+      "-",
+      "0.53V @ 600mA",
+      "0.4V @ 600mA",
+      "0.25V @ 200mA",
+      "0.145V @ 250mA",
+      "0.26V @ 450mA",
+      "0.75V @ 1A",
+      "0.2V @ 300mA",
+      "0.475V @ 1A",
+      "0.18V @ 200mA"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_129",
+    "spec_name": "전류 - 출력",
+    "spec_values": [
+      "200mA",
+      "100mA",
+      "300mA",
+      "150mA",
+      "1A",
+      "500mA",
+      "600mA",
+      "800mA",
+      "250mA",
+      "450mA",
+      "2A",
+      "1.5A(스위치)",
+      "1.5A",
+      "3A",
+      "2.5A",
+      "4A",
+      "2.5A(스위치)",
+      "1.6A(스위치)"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_477",
+    "spec_name": "전류 - 정동작(Iq)",
+    "spec_values": [
+      "60 µA",
+      "5.5 mA",
+      "95 µA",
+      "55 µA",
+      "39 µA",
+      "6 mA",
+      "90 µA",
+      "180 µA",
+      "80 µA",
+      "4 µA",
+      "10 mA",
+      "23 µA",
+      "2.5 mA",
+      "15 µA",
+      "220 µA"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2064",
+    "spec_name": "PSRR",
+    "spec_values": [
+      "73dB(1kHz)",
+      "62dB(120Hz)",
+      "75dB(1kHz)",
+      "60dB(1kHz)",
+      "80dB ~ 65dB(1kHz ~ 10kHz)",
+      "70dB(120Hz)",
+      "68dB ~ 45db(100Hz ~ 10kHz)",
+      "68dB ~ 54dB(100Hz ~ 10kHz)",
+      "70dB ~ 60dB(100Hz ~ 1kHz)",
+      "75dB(100Hz)",
+      "65dB(100Hz ~ 1kHz)",
+      "49dB(120Hz)",
+      "75dB ~ 55dB(1kHz ~ 10kHz)",
+      "80dB(120Hz)",
+      "68dB(1kHz)",
+      "91dB ~ 48dB(100Hz ~ 100kHz)",
+      "80dB ~ 65dB(120Hz)",
+      "65dB ~ 40dB(100Hz ~ 1MHz)",
+      "52dB(1kHz ~ 1MHz)",
+      "70dB ~ 43dB(100Hz ~ 100kHz)"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2196",
+    "spec_name": "전류 - 공급(최대)",
+    "spec_values": [
+      "65 µA",
+      "15 mA",
+      "6 mA",
+      "270 µA",
+      "370 µA",
+      "2 mA",
+      "40 µA"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_142",
+    "spec_name": "메모리 크기",
+    "spec_values": [
+      "1Kbit",
+      "2Kbit",
+      "64Kbit",
+      "8Kbit",
+      "16Kbit",
+      "32Kbit",
+      "4Kbit",
+      "16Mbit"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_800",
+    "spec_name": "클록 주파수",
+    "spec_values": [
+      "2 MHz",
+      "1 MHz",
+      "125 kHz",
+      "100 kHz",
+      "400 kHz",
+      "100 MHz"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2042",
+    "spec_name": "쓰기 주기 시간 - 워드, 페이지",
+    "spec_values": [
+      "5ms",
+      "6ms",
+      "3ms, 3ms"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_276",
+    "spec_name": "전압 - 공급",
+    "spec_values": [
+      "2.5V ~ 5.5V",
+      "1.7V ~ 3.6V",
+      "2.7V ~ 4.5V",
+      "1.7V ~ 5.5V",
+      "1.8V ~ 5.5V",
+      "1.65V ~ 3.6V",
+      "1.15V ~ 1.25V",
+      "2.375V ~ 3.465V",
+      "1.14V ~ 1.26V",
+      "1.425V ~ 1.575V",
+      "4.5V ~ 5.5V",
+      "2.8V ~ 5.5V, 4.5V ~ 5.5V",
+      "4.75V ~ 5.25V",
+      "1.65V ~ 5.5V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2192",
+    "spec_name": "접근 시간",
+    "spec_values": [
+      "450 ns",
+      "550 ns",
+      "4.5 µs",
+      "900 ns",
+      "12 ns"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_581",
+    "spec_name": "모니터링되는 전압 개수",
+    "spec_values": [
+      "1"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_846",
+    "spec_name": "전압 - 임계값",
+    "spec_values": [
+      "2.93V",
+      "3.08V",
+      "2.9V",
+      "3V",
+      "4.63V",
+      "3.075V",
+      "2.925V",
+      "2.32V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_582",
+    "spec_name": "리셋 타임아웃",
+    "spec_values": [
+      "1ms 최소",
+      "140ms 최소",
+      "143ms 최소",
+      "-",
+      "150ms 최소",
+      "80ms 최소",
+      "조정가능/선택가능"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_87",
+    "spec_name": "출력 개수",
+    "spec_values": [
+      "1",
+      "-"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_1471",
+    "spec_name": "전압 - 입력(최소)",
+    "spec_values": [
+      "2.5V",
+      "2.3V",
+      "3V",
+      "4.2V",
+      "4.5V",
+      "2.7V",
+      "0.9V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_384",
+    "spec_name": "주파수 - 스위칭",
+    "spec_values": [
+      "2.4MHz",
+      "2.2MHz",
+      "1.5MHz",
+      "최대 180kHz",
+      "1.3MHz",
+      "740kHz",
+      "750kHz",
+      "580kHz",
+      "4MHz",
+      "600kHz",
+      "500kHz ~ 2MHz",
+      "1.4MHz",
+      "1.2MHz"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2094",
+    "spec_name": "회로 개수",
+    "spec_values": [
+      "1",
+      "2",
+      "4"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_511",
+    "spec_name": "슬루율",
+    "spec_values": [
+      "1.9V/µs",
+      "0.6V/µs",
+      "-",
+      "0.4V/µs",
+      "0.3V/µs",
+      "0.5V/µs",
+      "1.7V/µs"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_658",
+    "spec_name": "이득 대역폭 곱",
+    "spec_values": [
+      "1 MHz",
+      "1.1 MHz",
+      "900 kHz",
+      "700 kHz",
+      "1.2 MHz"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_974",
+    "spec_name": "전류 - 입력 바이어스",
+    "spec_values": [
+      "1 pA",
+      "20 nA",
+      "45 nA",
+      "10 nA",
+      "15 nA",
+      "10 pA",
+      "2 pA"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_975",
+    "spec_name": "전압 - 입력 오프셋",
+    "spec_values": [
+      "1.6 mV",
+      "2 mV",
+      "300 µV",
+      "3 mV",
+      "1 mV",
+      "4.5 mV"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_449",
+    "spec_name": "전류 - 공급",
+    "spec_values": [
+      "50µA",
+      "700µA(x2 채널)",
+      "800µA(x2 채널)",
+      "300µA",
+      "500µA(x2 채널)",
+      "300µA(x2 채널)",
+      "1.4mA(x4 채널)",
+      "70µA",
+      "100µA",
+      "85µA"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2115",
+    "spec_name": "전류 - 출력/채널",
+    "spec_values": [
+      "30 mA",
+      "40 mA",
+      "23 mA"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2609",
+    "spec_name": "전압 - 범위(최소)",
+    "spec_values": [
+      "1.8 V",
+      "3 V",
+      "2.5 V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2610",
+    "spec_name": "전압 - 범위(최대)",
+    "spec_values": [
+      "5.5 V",
+      "30 V",
+      "26 V",
+      "32 V",
+      "36 V",
+      "6 V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_1328",
+    "spec_name": "LAB/CLB 개수",
+    "spec_values": [
+      "125",
+      "32",
+      "160",
+      "440",
+      "80"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_457",
+    "spec_name": "논리 소자/셀 개수",
+    "spec_values": [
+      "2000",
+      "256",
+      "1280",
+      "7384",
+      "12828",
+      "19728",
+      "3520",
+      "640"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_1329",
+    "spec_name": "총 RAM 비트",
+    "spec_values": [
+      "110592",
+      "65536",
+      "125829",
+      "744489",
+      "18432",
+      "1069548",
+      "81920"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_151",
+    "spec_name": "게이트 개수",
+    "spec_values": [
+      "60000"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_404",
+    "spec_name": "구동기/수신기 개수",
+    "spec_values": [
+      "1/1"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_1683",
+    "spec_name": "수신기 히스테리시스",
+    "spec_values": [
+      "120 mV",
+      "10 mV",
+      "300 mV"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_448",
+    "spec_name": "데이터 전송률",
+    "spec_values": [
+      "5Mbps",
+      "-"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_105",
+    "spec_name": "소자 개수",
+    "spec_values": [
+      "2",
+      "1"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_547",
+    "spec_name": "소자당 비트 수",
+    "spec_values": [
+      "1"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_592",
+    "spec_name": "전류 - 출력 High, Low",
+    "spec_values": [
+      "32mA, 32mA",
+      "-, 32mA"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_153",
+    "spec_name": "비트 수",
+    "spec_values": [
+      "10",
+      "12",
+      "8"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_348",
+    "spec_name": "샘플링 속도(초당)",
+    "spec_values": [
+      "22.3k",
+      "100k",
+      "188.9k"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_667",
+    "spec_name": "입력 개수",
+    "spec_values": [
+      "1",
+      "2, 4"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_1785",
+    "spec_name": "비율 - S/H:ADC",
+    "spec_values": [
+      "1:1"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_2198",
+    "spec_name": "A/D 컨버터 개수",
+    "spec_values": [
+      "1"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_346",
+    "spec_name": "전압 - 공급, 아날로그",
+    "spec_values": [
+      "2.7V ~ 5.5V"
+    ]
+  },
+  {
+    "spec_id": "DigiKey_347",
+    "spec_name": "전압 - 공급, 디지털",
+    "spec_values": [
+      "2.7V ~ 5.5V"
+    ]
+  },
+  {
+    "spec_id": "TME_2411",
+    "spec_name": "Program memory",
+    "spec_values": [
+      "3.5kB",
+      "0.384kB",
+      "0.896kB",
+      "7kB",
+      "8kB",
+      "1.75kB",
+      "14kB",
+      "0.768kB",
+      "2kB",
+      "64kB",
+      "128kB"
+    ]
+  },
+  {
+    "spec_id": "TME_409",
+    "spec_name": "Clock frequency",
+    "spec_values": [
+      "20MHz",
+      "4MHz",
+      "16MHz",
+      "8MHz",
+      "32MHz",
+      "25MHz",
+      "64MHz",
+      "41.667MHz",
+      "400kHz",
+      "1MHz",
+      "10MHz",
+      "72MHz",
+      "168MHz",
+      "170MHz",
+      "48MHz",
+      "180MHz",
+      "150MHz"
+    ]
+  },
+  {
+    "spec_id": "TME_98",
+    "spec_name": "Supply voltage",
+    "spec_values": [
+      "3...5.5V DC",
+      "2...5.5V DC",
+      "2.3...5.5V DC",
+      "1.8...5.5V DC",
+      "4.2...5.5V DC",
+      "4...5.5V DC",
+      "2.5...5.5V",
+      "2.35...3.6V DC",
+      "2...3.6V DC",
+      "1.8...3.6V DC",
+      "1.65...3.6V DC",
+      "1.71...3.6V DC",
+      "2.4...3.6V DC",
+      "1.7...3.6V DC",
+      "1.62...3.6V DC",
+      "2...6V DC",
+      "3...15V DC",
+      "1.65...5.5V DC",
+      "4.5...5.5V DC",
+      "3...3.6V DC",
+      "1.8V DC",
+      "2.7...3.6V DC",
+      "1.15...1.25V DC"
+    ]
+  },
+  {
+    "spec_id": "TME_789",
+    "spec_name": "Number of inputs/outputs",
+    "spec_values": [
+      "16",
+      "4/3",
+      "6/5",
+      "6",
+      "16/15",
+      "12/11",
+      "25",
+      "22",
+      "12",
+      "13",
+      "35",
+      "36/35",
+      "39",
+      "37",
+      "18",
+      "82",
+      "38",
+      "26",
+      "43",
+      "52",
+      "114",
+      "15",
+      "30",
+      "36",
+      "28",
+      "20",
+      "72",
+      "34",
+      "54",
+      "160"
+    ]
+  },
+  {
+    "spec_id": "TME_794",
+    "spec_name": "Number of 8bit timers",
+    "spec_values": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ]
+  },
+  {
+    "spec_id": "TME_790",
+    "spec_name": "Number of 16bit timers",
+    "spec_values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "10",
+      "8",
+      "11"
+    ]
+  },
+  {
+    "spec_id": "TME_2946",
+    "spec_name": "Number of capacitive channels",
+    "spec_values": [
+      "3",
+      "2",
+      "7",
+      "4",
+      "12",
+      "8",
+      "11",
+      "5",
+      "30"
+    ]
+  },
+  {
+    "spec_id": "TME_3461",
+    "spec_name": "Memory",
+    "spec_values": [
+      "128B EEPROM",
+      "224B SRAM",
+      "3500B FLASH",
+      "16B SRAM",
+      "375B FLASH",
+      "64B SRAM",
+      "0.875kB FLASH",
+      "0.5kB SRAM",
+      "7000B FLASH",
+      "256B EEPROM",
+      "256B SRAM",
+      "8000B FLASH",
+      "128B SRAM",
+      "1750B FLASH",
+      "1kB SRAM",
+      "14000B FLASH",
+      "368B SRAM",
+      "23B SRAM",
+      "750B FLASH",
+      "64B EEPROM",
+      "68B SRAM",
+      "24B SRAM",
+      "3kB EPROM",
+      "1kB EEPROM",
+      "3648B SRAM",
+      "62.5kB FLASH",
+      "3896B SRAM",
+      "3808B SRAM",
+      "125kB FLASH",
+      "2Mb EEPROM",
+      "512kb EEPROM",
+      "1kb EEPROM",
+      "2kb EEPROM",
+      "64kb EEPROM",
+      "8kb EEPROM",
+      "256kb EEPROM",
+      "16kb EEPROM",
+      "4kb EEPROM",
+      "20kB SRAM",
+      "64kB FLASH",
+      "128kB FLASH",
+      "8kB SRAM",
+      "32kB FLASH",
+      "192kB SRAM",
+      "1MB FLASH",
+      "1kB RAM",
+      "8kB FLASH",
+      "32kB SRAM",
+      "4kB SRAM",
+      "36kB SRAM",
+      "40kB SRAM",
+      "256kB FLASH",
+      "128kB SRAM",
+      "512kB FLASH",
+      "256kB SRAM",
+      "16kB FLASH",
+      "2kB SRAM",
+      "60kB FLASH",
+      "1kB FLASH",
+      "4kB RAM",
+      "2kB RAM",
+      "4kB FLASH",
+      "64b FLASH",
+      "8kb FLASH",
+      "504kB RAM"
+    ]
+  },
+  {
+    "spec_id": "TME_32",
+    "spec_name": "Operating temperature",
+    "spec_values": [
+      "0...125°C",
+      "-40...125°C",
+      "-40...85°C",
+      "-20...125°C",
+      "0...70°C",
+      "-40...105°C",
+      "-25...85°C",
+      "-40...150°C",
+      "-25...125°C"
+    ]
+  },
+  {
+    "spec_id": "TME_403",
+    "spec_name": "Number of comparators",
+    "spec_values": [
+      "2",
+      "1",
+      "7",
+      "8",
+      "0"
+    ]
+  },
+  {
+    "spec_id": "TME_31",
+    "spec_name": "Terminal pitch",
+    "spec_values": [
+      "2.54mm",
+      "0.95mm",
+      "0.65mm",
+      "1.27mm",
+      "0.8mm"
+    ]
+  },
+  {
+    "spec_id": "TME_1481",
+    "spec_name": "Operating frequency",
+    "spec_values": [
+      "0...20MHz",
+      "0...4MHz",
+      "0...16MHz",
+      "0...8MHz",
+      "0...32MHz",
+      "0...40MHz",
+      "0...64MHz",
+      "0...41667kHz"
+    ]
+  },
+  {
+    "spec_id": "TME_3219",
+    "spec_name": "Built-in generator",
+    "spec_values": [
+      "4MHz",
+      "32kHz",
+      "16MHz",
+      "8MHz",
+      "32MHz"
+    ]
+  },
+  {
+    "spec_id": "TME_3658",
+    "spec_name": "Manufacturer standard package",
+    "spec_values": [
+      "3000pcs.",
+      "45pcs.",
+      "2000pcs.",
+      "1000pcs.",
+      "25pcs.",
+      "60pcs.",
+      "67pcs.",
+      "100pcs.",
+      "42pcs.",
+      "57pcs.",
+      "27pcs.",
+      "15pcs.",
+      "160pcs.",
+      "2500pcs.",
+      "18pcs.",
+      "48pcs.",
+      "38pcs."
+    ]
+  },
+  {
+    "spec_id": "TME_792",
+    "spec_name": "Number of 10bit A/D converters",
+    "spec_values": [
+      "2",
+      "5",
+      "8",
+      "4"
+    ]
+  },
+  {
+    "spec_id": "TME_624",
+    "spec_name": "Input voltage",
+    "spec_values": [
+      "0...15V",
+      "4.75...10V",
+      "2.5...6V",
+      "1.25...29V",
+      "4.3...16V",
+      "2.3...6V",
+      "3.5...20V",
+      "2.2...5.5V",
+      "2.5...18V",
+      "2.5...13V",
+      "1.5...10V",
+      "2.5...5.5V",
+      "2.6...15V",
+      "6.5...12V",
+      "1.6...6V",
+      "0...16V",
+      "3.6...18V",
+      "6...30V",
+      "0...36V",
+      "3.8...32V DC",
+      "4.5...36V DC",
+      "5.5...36V DC",
+      "2.6...16V DC",
+      "85...265V",
+      "3...40V DC",
+      "3...36V DC",
+      "2.9...5.5V DC",
+      "4.5...28V DC",
+      "6...42V DC",
+      "0.35...5.5V DC"
+    ]
+  },
+  {
+    "spec_id": "TME_402",
+    "spec_name": "Quiescent current",
+    "spec_values": [
+      "1.6µA",
+      "1.4mA",
+      "170µA",
+      "1.1mA",
+      "2.5mA",
+      "40µA",
+      "10µA",
+      "20µA"
+    ]
+  },
+  {
+    "spec_id": "TME_2633",
+    "spec_name": "Heatsink thickness",
+    "spec_values": [
+      "1.22...1.32mm",
+      "0.51...0.6mm"
+    ]
+  },
+  {
+    "spec_id": "TME_383",
+    "spec_name": "Number of channels",
+    "spec_values": [
+      "1",
+      "2",
+      "4",
+      "single",
+      "dual",
+      "hex",
+      "6",
+      "quad"
+    ]
+  },
+  {
+    "spec_id": "TME_2911",
+    "spec_name": "Number of output compare channels",
+    "spec_values": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "10",
+      "6",
+      "3"
+    ]
+  },
+  {
+    "spec_id": "TME_2912",
+    "spec_name": "Number of input capture channels",
+    "spec_values": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "10",
+      "6",
+      "3"
+    ]
+  },
+  {
+    "spec_id": "TME_366",
+    "spec_name": "Voltage drop",
+    "spec_values": [
+      "1V",
+      "1.15V",
+      "0.4V",
+      "0.35V",
+      "0.45V",
+      "0.25V",
+      "0.16V",
+      "0.5V",
+      "1.3V",
+      "1.2V",
+      "0.69V",
+      "55mV",
+      "0.178V"
+    ]
+  },
+  {
+    "spec_id": "TME_365",
+    "spec_name": "Output current",
+    "spec_values": [
+      "0.8A",
+      "1A",
+      "0.6A",
+      "0.1A",
+      "0.5A",
+      "0.25A",
+      "12mA",
+      "0.3A",
+      "1.35A",
+      "0.2A",
+      "1.2A",
+      "0.15A",
+      "2A",
+      "3A",
+      "120...170mA",
+      "233...268mA",
+      "1.5A",
+      "2.5A",
+      "0.175A"
+    ]
+  },
+  {
+    "spec_id": "TME_364",
+    "spec_name": "Output voltage",
+    "spec_values": [
+      "3.3V",
+      "5V",
+      "1.8V",
+      "3.3V DC",
+      "0.8...30V DC",
+      "1.23...31V DC",
+      "1.25...29V DC",
+      "1.25...38V DC",
+      "1.25...36V DC",
+      "0.8...3.3V DC",
+      "1.235...35V DC",
+      "1.25...40V DC",
+      "0.8...31V DC",
+      "1.2...12V DC",
+      "1...29.4V DC",
+      "2...5.5V DC",
+      "5V DC"
+    ]
+  },
+  {
+    "spec_id": "TME_793",
+    "spec_name": "Number of PWM channels",
+    "spec_values": [
+      "2",
+      "1",
+      "3",
+      "4",
+      "10",
+      "6"
+    ]
+  },
+  {
+    "spec_id": "TME_39",
+    "spec_name": "Tolerance",
+    "spec_values": [
+      "±2%",
+      "±4%",
+      "±1%",
+      "±1.5%",
+      "±3%",
+      "2...3%",
+      "±7.4%"
+    ]
+  },
+  {
+    "spec_id": "TME_3025",
+    "spec_name": "Input offset current",
+    "spec_values": [
+      "40nA",
+      "1pA",
+      "0.1nA",
+      "0.2nA",
+      "150nA",
+      "4nA"
+    ]
+  },
+  {
+    "spec_id": "TME_3175",
+    "spec_name": "Voltage supply range",
+    "spec_values": [
+      "3...30V DC",
+      "6...36V DC",
+      "± 1.5...15V DC",
+      "± 2.5...15V DC",
+      "5...30V DC",
+      "2.7...6V DC",
+      "± 2.25...20V DC",
+      "4.5...40V DC",
+      "± 5...15V DC",
+      "1.8...6V DC",
+      "2.7...5.5V DC",
+      "2.5...5.5V DC",
+      "1.8...5.5V DC",
+      "± 1.5...16V DC",
+      "3...32V DC",
+      "± 1.35...8V DC",
+      "2.7...16V DC"
+    ]
+  },
+  {
+    "spec_id": "TME_3122",
+    "spec_name": "Input bias current",
+    "spec_values": [
+      "0.2µA",
+      "1pA",
+      "0.1nA",
+      "0.2nA",
+      "0.5µA",
+      "20nA"
+    ]
+  },
+  {
+    "spec_id": "TME_96",
+    "spec_name": "DC supply current",
+    "spec_values": [
+      "2.5mA",
+      "20mA",
+      "10mA"
+    ]
+  },
+  {
+    "spec_id": "TME_144",
+    "spec_name": "Frequency",
+    "spec_values": [
+      "1.1MHz",
+      "0.45MHz",
+      "0.5MHz",
+      "1.5MHz",
+      "62...70kHz",
+      "124...140kHz",
+      "33...100kHz",
+      "180kHz",
+      "2.5MHz",
+      "250kHz",
+      "0.1MHz",
+      "300kHz",
+      "1.7MHz",
+      "62MHz",
+      "83.3MHz",
+      "50MHz",
+      "100MHz",
+      "152MHz",
+      "402MHz"
+    ]
+  },
+  {
+    "spec_id": "TME_243",
+    "spec_name": "Breakdown voltage",
+    "spec_values": [
+      "700V"
+    ]
+  },
+  {
+    "spec_id": "TME_270",
+    "spec_name": "On-state resistance",
+    "spec_values": [
+      "27.6Ω",
+      "45Ω",
+      "7.8Ω",
+      "11.7Ω",
+      "2.6Ω",
+      "21Ω"
+    ]
+  },
+  {
+    "spec_id": "TME_397",
+    "spec_name": "Bandwidth",
+    "spec_values": [
+      "1.1MHz",
+      "1MHz",
+      "1.3MHz",
+      "1.9MHz",
+      "3MHz",
+      "10MHz",
+      "20MHz",
+      "15MHz",
+      "0.7MHz",
+      "4MHz"
+    ]
+  },
+  {
+    "spec_id": "TME_404",
+    "spec_name": "Input offset voltage",
+    "spec_values": [
+      "9mV",
+      "1mV",
+      "13mV",
+      "4mV",
+      "4.5mV",
+      "3mV",
+      "0.1mV",
+      "6mV"
+    ]
+  },
+  {
+    "spec_id": "TME_632",
+    "spec_name": "Efficiency",
+    "spec_values": [
+      "93%",
+      "85%",
+      "96%"
+    ]
+  },
+  {
+    "spec_id": "TME_2388",
+    "spec_name": "Slew rate",
+    "spec_values": [
+      "0.6V/μs",
+      "3.5V/μs",
+      "0.4V/μs",
+      "0.45V/μs",
+      "13V/μs",
+      "10V/μs",
+      "7V/μs",
+      "0.35V/μs",
+      "0.3V/μs",
+      "16V/μs",
+      "2.4V/μs"
+    ]
+  },
+  {
+    "spec_id": "TME_1815",
+    "spec_name": "Duty cycle factor",
+    "spec_values": [
+      "0...45%"
+    ]
+  },
+  {
+    "spec_id": "TME_120",
+    "spec_name": "Operating voltage",
+    "spec_values": [
+      "4.4...36V DC",
+      "7...40V DC",
+      "1.8...5.5V",
+      "2.5...5.5V",
+      "2.8...5.25V",
+      "1.7...5.5V"
+    ]
+  },
+  {
+    "spec_id": "TME_797",
+    "spec_name": "Number of 12bit A/D converters",
+    "spec_values": [
+      "13",
+      "10",
+      "17",
+      "12",
+      "11",
+      "14",
+      "4",
+      "5",
+      "16",
+      "1",
+      "8",
+      "6",
+      "9"
+    ]
+  },
+  {
+    "spec_id": "TME_798",
+    "spec_name": "Number of 32bit timers",
+    "spec_values": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "spec_id": "TME_2170",
+    "spec_name": "Max number of cycles",
+    "spec_values": [
+      "1M"
+    ]
+  },
+  {
+    "spec_id": "TME_2915",
+    "spec_name": "Number of 12bit D/A converters",
+    "spec_values": [
+      "4",
+      "2",
+      "7",
+      "3"
+    ]
+  },
+  {
+    "spec_id": "TME_36",
+    "spec_name": "Power",
+    "spec_values": [
+      "16W",
+      "13W",
+      "20W",
+      "10W"
+    ]
+  },
+  {
+    "spec_id": "TME_370",
+    "spec_name": "Operating current",
+    "spec_values": [
+      "0.019mA"
+    ]
+  },
+  {
+    "spec_id": "TME_407",
+    "spec_name": "Memory organisation",
+    "spec_values": [
+      "256kx8bit",
+      "64kx8bit",
+      "256kx4bit",
+      "256x8bit",
+      "8kx8bit",
+      "2x128x8bit",
+      "1kx8bit",
+      "32kx8bit",
+      "2kx8bit",
+      "512x8bit",
+      "128x8/64x16bit"
+    ]
+  },
+  {
+    "spec_id": "TME_408",
+    "spec_name": "Access time",
+    "spec_values": [
+      "5ms",
+      "900ns"
+    ]
+  },
+  {
+    "spec_id": "TME_2947",
+    "spec_name": "Number of 16bit A/D converters",
+    "spec_values": [
+      "1"
+    ]
+  },
+  {
+    "spec_id": "TME_3024",
+    "spec_name": "Number of gates",
+    "spec_values": [
+      "250",
+      "1.6k",
+      "800"
+    ]
+  },
+  {
+    "spec_id": "TME_58",
+    "spec_name": "Number of inputs",
+    "spec_values": [
+      "2"
+    ]
+  },
+  {
+    "spec_id": "TME_63",
+    "spec_name": "Number of outputs",
+    "spec_values": [
+      "2"
+    ]
+  },
+  {
+    "spec_id": "TME_428",
+    "spec_name": "Delay time",
+    "spec_values": [
+      "15ns",
+      "20ns",
+      "10ns",
+      "8ns"
+    ]
+  },
+  {
+    "spec_id": "TME_2364",
+    "spec_name": "Number of macrocells",
+    "spec_values": [
+      "8",
+      "10",
+      "72",
+      "36",
+      "40",
+      "15408"
+    ]
+  }
+]

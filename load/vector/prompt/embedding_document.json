@@ -1,0 +1,5 @@
+{
+  "default_model": "text-embedding-3-small",
+  "document_format": "{key}: {value}",
+  "metadata_policy": "Copy every original Definitions.json field unchanged into ChromaDB metadata."
+}

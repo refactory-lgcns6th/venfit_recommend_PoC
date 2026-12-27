@@ -1,0 +1,130 @@
+[
+  {
+    "vendor_id": "DigiKey_150",
+    "vendor_name": "Microchip Technology"
+  },
+  {
+    "vendor_id": "DigiKey_1690",
+    "vendor_name": "Raspberry Pi"
+  },
+  {
+    "vendor_id": "DigiKey_497",
+    "vendor_name": "STMicroelectronics"
+  },
+  {
+    "vendor_id": "DigiKey_264",
+    "vendor_name": "Toshiba Semiconductor and Storage"
+  },
+  {
+    "vendor_id": "DigiKey_31",
+    "vendor_name": "Diodes Incorporated"
+  },
+  {
+    "vendor_id": "DigiKey_488",
+    "vendor_name": "onsemi"
+  },
+  {
+    "vendor_id": "DigiKey_1028",
+    "vendor_name": "Richtek USA Inc."
+  },
+  {
+    "vendor_id": "DigiKey_296",
+    "vendor_name": "Texas Instruments"
+  },
+  {
+    "vendor_id": "DigiKey_1016",
+    "vendor_name": "MaxLinear, Inc."
+  },
+  {
+    "vendor_id": "DigiKey_5369",
+    "vendor_name": "BYTe Semiconductor"
+  },
+  {
+    "vendor_id": "DigiKey_893",
+    "vendor_name": "Torex Semiconductor Ltd"
+  },
+  {
+    "vendor_id": "DigiKey_544",
+    "vendor_name": "Altera"
+  },
+  {
+    "vendor_id": "DigiKey_220",
+    "vendor_name": "Lattice Semiconductor Corporation"
+  },
+  {
+    "vendor_id": "DigiKey_2134",
+    "vendor_name": "Efinix, Inc."
+  },
+  {
+    "vendor_id": "DigiKey_568",
+    "vendor_name": "NXP USA Inc."
+  },
+  {
+    "vendor_id": "DigiKey_1727",
+    "vendor_name": "Nexperia USA Inc."
+  },
+  {
+    "vendor_id": "TME_35",
+    "vendor_name": "STMicroelectronics"
+  },
+  {
+    "vendor_id": "TME_43",
+    "vendor_name": "DIOTEC SEMICONDUCTOR"
+  },
+  {
+    "vendor_id": "TME_584",
+    "vendor_name": "DIODES INCORPORATED"
+  },
+  {
+    "vendor_id": "TME_41",
+    "vendor_name": "ONSEMI"
+  },
+  {
+    "vendor_id": "TME_632",
+    "vendor_name": "MICROCHIP TECHNOLOGY"
+  },
+  {
+    "vendor_id": "TME_77",
+    "vendor_name": "TEXAS INSTRUMENTS"
+  },
+  {
+    "vendor_id": "TME_95",
+    "vendor_name": "HOLTEK"
+  },
+  {
+    "vendor_id": "TME_68",
+    "vendor_name": "Analog Devices"
+  },
+  {
+    "vendor_id": "TME_612",
+    "vendor_name": "ALPHA & OMEGA SEMICONDUCTOR"
+  },
+  {
+    "vendor_id": "TME_86",
+    "vendor_name": "POWER INTEGRATIONS"
+  },
+  {
+    "vendor_id": "TME_568",
+    "vendor_name": "SEMTECH"
+  },
+  {
+    "vendor_id": "TME_1284",
+    "vendor_name": "ROHM SEMICONDUCTOR"
+  },
+  {
+    "vendor_id": "TME_1429",
+    "vendor_name": "Analog Devices (MAXIM INTEGRATED)"
+  },
+  {
+    "vendor_id": "TME_1241",
+    "vendor_name": "NEXPERIA"
+  },
+  {
+    "vendor_id": "TME_94",
+    "vendor_name": "AMD XILINX"
+  },
+  {
+    "vendor_id": "TME_601",
+    "vendor_name": "INTEL"
+  }
+]

@@ -1,0 +1,2107 @@
+{
+  "created_at": "2026-12-26T21:03:32+09:00",
+  "requested_count": 100,
+  "seed": 42,
+  "tests": [
+    {
+      "test_id": "test_0001",
+      "target_item_id": "TME_M24256-BWMN6TP",
+      "vendor_id": "TME_35",
+      "category_id": "TME_100280",
+      "question": "EEPROM memory 방식의 집적 회로를 찾고 있습니다. 메모리 구성은 32kx8bit여야 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_367",
+          "spec_name": "Type of integrated circuit",
+          "type": "categorical",
+          "spec_value": "EEPROM memory"
+        },
+        {
+          "spec_id": "TME_407",
+          "spec_name": "Memory organisation",
+          "type": "numerical",
+          "spec_value": "32kx8bit"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0002",
+      "target_item_id": "DigiKey_58",
+      "vendor_id": "DigiKey_497",
+      "category_id": "DigiKey_699",
+      "question": "보호 기능은 과전류이며 전류 - 공급(최대)는 6 mA인 제품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_2066",
+          "spec_name": "보호 기능",
+          "type": "categorical",
+          "spec_value": "과전류"
+        },
+        {
+          "spec_id": "DigiKey_2196",
+          "spec_name": "전류 - 공급(최대)",
+          "type": "numerical",
+          "spec_value": "6 mA"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0003",
+      "target_item_id": "DigiKey_13",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "발진기 유형은 내부이고 전압 - 공급(Vcc/Vdd)은 2V ~ 5.5V 범위인 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_283",
+          "spec_name": "발진기 유형",
+          "type": "categorical",
+          "spec_value": "내부"
+        },
+        {
+          "spec_id": "DigiKey_1112",
+          "spec_name": "전압 - 공급(Vcc/Vdd)",
+          "type": "numerical",
+          "spec_value": "2V ~ 5.5V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0004",
+      "target_item_id": "TME_SN74LVC1G125DBVR",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113421",
+      "question": "출력 종류(Kind of output)가 3-state이고 Quiescent current가 10µA인 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_429",
+          "spec_name": "Kind of output",
+          "type": "categorical",
+          "spec_value": "3-state"
+        },
+        {
+          "spec_id": "TME_402",
+          "spec_name": "Quiescent current",
+          "type": "numerical",
+          "spec_value": "10µA"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0005",
+      "target_item_id": "DigiKey_141",
+      "vendor_id": "DigiKey_296",
+      "category_id": "DigiKey_739",
+      "question": "패키지/케이스가 SC-74A인 부품 중 전압 - 입력(최소)이 0.9V인 제품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_16",
+          "spec_name": "패키지/케이스",
+          "type": "categorical",
+          "spec_value": "SC-74A"
+        },
+        {
+          "spec_id": "DigiKey_1471",
+          "spec_name": "전압 - 입력(최소)",
+          "type": "numerical",
+          "spec_value": "0.9V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0006",
+      "target_item_id": "DigiKey_126",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_691",
+      "question": "출력이 푸시-풀/토템 폴 방식이고 전압 - 임계값이 2.9V인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_71",
+          "spec_name": "출력",
+          "type": "categorical",
+          "spec_value": "푸시-풀/토템 폴"
+        },
+        {
+          "spec_id": "DigiKey_846",
+          "spec_name": "전압 - 임계값",
+          "type": "numerical",
+          "spec_value": "2.9V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0007",
+      "target_item_id": "DigiKey_115",
+      "vendor_id": "DigiKey_893",
+      "category_id": "DigiKey_691",
+      "question": "유형은 전압 감지기이며 작동 온도 범위가 -40°C ~ 85°C(TA)인 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_183",
+          "spec_name": "유형",
+          "type": "categorical",
+          "spec_value": "전압 감지기"
+        },
+        {
+          "spec_id": "DigiKey_252",
+          "spec_name": "작동 온도",
+          "type": "numerical",
+          "spec_value": "-40°C ~ 85°C(TA)"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0008",
+      "target_item_id": "DigiKey_72",
+      "vendor_id": "DigiKey_31",
+      "category_id": "DigiKey_699",
+      "question": "공급 장치 패키지가 SOT-23-5이고 작동 온도 범위가 -40°C ~ 85°C인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1291",
+          "spec_name": "공급 장치 패키지",
+          "type": "categorical",
+          "spec_value": "SOT-23-5"
+        },
+        {
+          "spec_id": "DigiKey_252",
+          "spec_name": "작동 온도",
+          "type": "numerical",
+          "spec_value": "-40°C ~ 85°C"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0009",
+      "target_item_id": "TME_SN74LVC1G17DBVR",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113421",
+      "question": "SOT23-5 케이스를 사용하고 채널 수는 1인 부품이 필요합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_35",
+          "spec_name": "Case",
+          "type": "categorical",
+          "spec_value": "SOT23-5"
+        },
+        {
+          "spec_id": "TME_383",
+          "spec_name": "Number of channels",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0010",
+      "target_item_id": "DigiKey_53",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_699",
+      "question": "패키지/케이스가 6-UFDFN 노출형 패드이고 전류 - 공급(최대)가 65 µA인 부품을 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_16",
+          "spec_name": "패키지/케이스",
+          "type": "categorical",
+          "spec_value": "6-UFDFN 노출형 패드"
+        },
+        {
+          "spec_id": "DigiKey_2196",
+          "spec_name": "전류 - 공급(최대)",
+          "type": "numerical",
+          "spec_value": "65 µA"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0011",
+      "target_item_id": "TME_STM32F429ZGT6",
+      "vendor_id": "TME_35",
+      "category_id": "TME_112866",
+      "question": "Family가 STM32F4인 제품 중 Memory는 256kB SRAM인 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2826",
+          "spec_name": "Family",
+          "type": "categorical",
+          "spec_value": "STM32F4"
+        },
+        {
+          "spec_id": "TME_3461",
+          "spec_name": "Memory",
+          "type": "numerical",
+          "spec_value": "256kB SRAM"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0012",
+      "target_item_id": "TME_ATF16V8BQL-15PU",
+      "vendor_id": "TME_632",
+      "category_id": "TME_113417",
+      "question": "Type of integrated circuit이 CPLD인 제품을 찾고 있으며, Delay time은 15ns여야 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_367",
+          "spec_name": "Type of integrated circuit",
+          "type": "categorical",
+          "spec_value": "CPLD"
+        },
+        {
+          "spec_id": "TME_428",
+          "spec_name": "Delay time",
+          "type": "numerical",
+          "spec_value": "15ns"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0013",
+      "target_item_id": "TME_TL064IDT",
+      "vendor_id": "TME_35",
+      "category_id": "TME_112843",
+      "question": "Case가 SO14인 데다 Operating temperature 범위가 -40...105°C인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_35",
+          "spec_name": "Case",
+          "type": "categorical",
+          "spec_value": "SO14"
+        },
+        {
+          "spec_id": "TME_32",
+          "spec_name": "Operating temperature",
+          "type": "numerical",
+          "spec_value": "-40...105°C"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0014",
+      "target_item_id": "DigiKey_45",
+      "vendor_id": "DigiKey_488",
+      "category_id": "DigiKey_699",
+      "question": "패키지/케이스가 SOT-23-5 Thin이고 조정기 개수는 1인 제품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_16",
+          "spec_name": "패키지/케이스",
+          "type": "categorical",
+          "spec_value": "SOT-23-5 Thin"
+        },
+        {
+          "spec_id": "DigiKey_1065",
+          "spec_name": "조정기 개수",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0015",
+      "target_item_id": "TME_L5973D",
+      "vendor_id": "TME_35",
+      "category_id": "TME_100220",
+      "question": "Kind of package가 tube인 형태로 공급되며 Output current는 2.5A인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_909",
+          "spec_name": "Kind of package",
+          "type": "categorical",
+          "spec_value": "tube"
+        },
+        {
+          "spec_id": "TME_365",
+          "spec_name": "Output current",
+          "type": "numerical",
+          "spec_value": "2.5A"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0016",
+      "target_item_id": "TME_LDI1117-3.3U-DIO",
+      "vendor_id": "TME_43",
+      "category_id": "TME_112880",
+      "question": "전압 조정기 용도의 부품을 찾고 있습니다. Type of integrated circuit은 voltage regulator이고 Output voltage는 3.3V여야 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_367",
+          "spec_name": "Type of integrated circuit",
+          "type": "categorical",
+          "spec_value": "voltage regulator"
+        },
+        {
+          "spec_id": "TME_364",
+          "spec_name": "Output voltage",
+          "type": "numerical",
+          "spec_value": "3.3V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0017",
+      "target_item_id": "DigiKey_17",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "프로그램 메모리 유형은 플래시로, 전압 - 공급(Vcc/Vdd)은 1.8V ~ 5.5V 범위인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_290",
+          "spec_name": "프로그램 메모리 유형",
+          "type": "categorical",
+          "spec_value": "플래시"
+        },
+        {
+          "spec_id": "DigiKey_1112",
+          "spec_name": "전압 - 공급(Vcc/Vdd)",
+          "type": "numerical",
+          "spec_value": "1.8V ~ 5.5V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0018",
+      "target_item_id": "DigiKey_16",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "코어 프로세서가 PIC인 제품 중 데이터 컨버터가 A/D 4x10b; D/A 1x5b인 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_506",
+          "spec_name": "코어 프로세서",
+          "type": "categorical",
+          "spec_value": "PIC"
+        },
+        {
+          "spec_id": "DigiKey_519",
+          "spec_name": "데이터 컨버터",
+          "type": "numerical",
+          "spec_value": "A/D 4x10b; D/A 1x5b"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0019",
+      "target_item_id": "DigiKey_48",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_699",
+      "question": "실장 유형이 표면 실장인 제품 가운데 작동 온도 범위가 -40°C ~ 125°C인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_69",
+          "spec_name": "실장 유형",
+          "type": "categorical",
+          "spec_value": "표면 실장"
+        },
+        {
+          "spec_id": "DigiKey_252",
+          "spec_name": "작동 온도",
+          "type": "numerical",
+          "spec_value": "-40°C ~ 125°C"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0020",
+      "target_item_id": "DigiKey_112",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_691",
+      "question": "실장 유형은 표면 실장으로, 리셋 타임아웃은 140ms 최소인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_69",
+          "spec_name": "실장 유형",
+          "type": "categorical",
+          "spec_value": "표면 실장"
+        },
+        {
+          "spec_id": "DigiKey_582",
+          "spec_name": "리셋 타임아웃",
+          "type": "numerical",
+          "spec_value": "140ms 최소"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0021",
+      "target_item_id": "DigiKey_120",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_691",
+      "question": "모니터링되는 전압 개수가 1인 제품 중 실장 유형이 표면 실장인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_69",
+          "spec_name": "실장 유형",
+          "type": "categorical",
+          "spec_value": "표면 실장"
+        },
+        {
+          "spec_id": "DigiKey_581",
+          "spec_name": "모니터링되는 전압 개수",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0022",
+      "target_item_id": "TME_PIC12F1572-I/P",
+      "vendor_id": "TME_632",
+      "category_id": "TME_100314",
+      "question": "집적 회로 유형은 PIC microcontroller를 원하며, 정전용량 채널 수는 4개인 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_367",
+          "spec_name": "Type of integrated circuit",
+          "type": "categorical",
+          "spec_value": "PIC microcontroller"
+        },
+        {
+          "spec_id": "TME_2946",
+          "spec_name": "Number of capacitive channels",
+          "type": "numerical",
+          "spec_value": "4"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0023",
+      "target_item_id": "TME_TNY278PN",
+      "vendor_id": "TME_86",
+      "category_id": "TME_100220",
+      "question": "Case가 DIP-8C인 제품 가운데 Input voltage는 85...265V인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_35",
+          "spec_name": "Case",
+          "type": "categorical",
+          "spec_value": "DIP-8C"
+        },
+        {
+          "spec_id": "TME_624",
+          "spec_name": "Input voltage",
+          "type": "numerical",
+          "spec_value": "85...265V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0024",
+      "target_item_id": "DigiKey_14",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "속도가 16MHz인 제품을 검토 중이며, 공급 장치 패키지는 SOT-23-6 형태여야 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1291",
+          "spec_name": "공급 장치 패키지",
+          "type": "categorical",
+          "spec_value": "SOT-23-6"
+        },
+        {
+          "spec_id": "DigiKey_143",
+          "spec_name": "속도",
+          "type": "numerical",
+          "spec_value": "16MHz"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0025",
+      "target_item_id": "TME_LM321MFX/NOPB",
+      "vendor_id": "TME_77",
+      "category_id": "TME_112843",
+      "question": "Mounting은 SMT여야 하고, Input offset voltage가 9mV인 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_10",
+          "spec_name": "Mounting",
+          "type": "categorical",
+          "spec_value": "SMT"
+        },
+        {
+          "spec_id": "TME_404",
+          "spec_name": "Input offset voltage",
+          "type": "numerical",
+          "spec_value": "9mV"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0026",
+      "target_item_id": "DigiKey_102",
+      "vendor_id": "DigiKey_497",
+      "category_id": "DigiKey_774",
+      "question": "EEPROM 형식의 메모리가 필요하고, 접근 시간은 450 ns인 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_961",
+          "spec_name": "메모리 형식",
+          "type": "categorical",
+          "spec_value": "EEPROM"
+        },
+        {
+          "spec_id": "DigiKey_2192",
+          "spec_name": "접근 시간",
+          "type": "numerical",
+          "spec_value": "450 ns"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0027",
+      "target_item_id": "TME_HEF4093BT.653",
+      "vendor_id": "TME_1241",
+      "category_id": "TME_113427",
+      "question": "Manufacturer가 NEXPERIA인 제품을 찾고 있으며, Number of channels는 quad여야 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2",
+          "spec_name": "Manufacturer",
+          "type": "categorical",
+          "spec_value": "NEXPERIA"
+        },
+        {
+          "spec_id": "TME_383",
+          "spec_name": "Number of channels",
+          "type": "numerical",
+          "spec_value": "quad"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0028",
+      "target_item_id": "TME_M93C46-WMN6TP",
+      "vendor_id": "TME_35",
+      "category_id": "TME_100280",
+      "question": "Interface가 Microwire를 지원하고 Memory는 1kb EEPROM인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_375",
+          "spec_name": "Interface",
+          "type": "categorical",
+          "spec_value": "Microwire"
+        },
+        {
+          "spec_id": "TME_3461",
+          "spec_name": "Memory",
+          "type": "numerical",
+          "spec_value": "1kb EEPROM"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0029",
+      "target_item_id": "TME_MSPM0L1303TRGER",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113635",
+      "question": "32-bit Kind of core를 갖추고 Memory가 2kB RAM인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_3437",
+          "spec_name": "Kind of core",
+          "type": "categorical",
+          "spec_value": "32-bit"
+        },
+        {
+          "spec_id": "TME_3461",
+          "spec_name": "Memory",
+          "type": "numerical",
+          "spec_value": "2kB RAM"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0030",
+      "target_item_id": "TME_SN74HCT125N",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113421",
+      "question": "Kind of package가 tube인 부품을 찾고 있으며, Operating temperature는 -40...85°C여야 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_909",
+          "spec_name": "Kind of package",
+          "type": "categorical",
+          "spec_value": "tube"
+        },
+        {
+          "spec_id": "TME_32",
+          "spec_name": "Operating temperature",
+          "type": "numerical",
+          "spec_value": "-40...85°C"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0031",
+      "target_item_id": "TME_LM1117T-3.3/NOPB",
+      "vendor_id": "TME_77",
+      "category_id": "TME_112880",
+      "question": "Kind of voltage regulator가 fixed인 제품 가운데 Number of channels는 1인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2572",
+          "spec_name": "Kind of voltage regulator",
+          "type": "categorical",
+          "spec_value": "fixed"
+        },
+        {
+          "spec_id": "TME_383",
+          "spec_name": "Number of channels",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0032",
+      "target_item_id": "DigiKey_113",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_691",
+      "question": "전압 - 임계값 3V 조건에 맞으면서 패키지/케이스가 TO-236-3인 부품으로 견적을 알아보고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_16",
+          "spec_name": "패키지/케이스",
+          "type": "categorical",
+          "spec_value": "TO-236-3"
+        },
+        {
+          "spec_id": "DigiKey_846",
+          "spec_name": "전압 - 임계값",
+          "type": "numerical",
+          "spec_value": "3V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0033",
+      "target_item_id": "TME_HT7550-1-SOT89TRLF",
+      "vendor_id": "TME_95",
+      "category_id": "TME_112880",
+      "question": "Type of integrated circuit이 voltage regulator로 분류되고 Number of channels는 1인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_367",
+          "spec_name": "Type of integrated circuit",
+          "type": "categorical",
+          "spec_value": "voltage regulator"
+        },
+        {
+          "spec_id": "TME_383",
+          "spec_name": "Number of channels",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0034",
+      "target_item_id": "TME_SC183CULTRT",
+      "vendor_id": "TME_568",
+      "category_id": "TME_100220",
+      "question": "Frequency가 2.5MHz인 부품을 검토 중이며, Kind of package는 reel인 제품으로 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_909",
+          "spec_name": "Kind of package",
+          "type": "categorical",
+          "spec_value": "reel"
+        },
+        {
+          "spec_id": "TME_144",
+          "spec_name": "Frequency",
+          "type": "numerical",
+          "spec_value": "2.5MHz"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0035",
+      "target_item_id": "DigiKey_143",
+      "vendor_id": "DigiKey_31",
+      "category_id": "DigiKey_739",
+      "question": "강압 기능이 필요하고 전류 - 출력은 2.5A인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_110",
+          "spec_name": "기능",
+          "type": "categorical",
+          "spec_value": "강압"
+        },
+        {
+          "spec_id": "DigiKey_129",
+          "spec_name": "전류 - 출력",
+          "type": "numerical",
+          "spec_value": "2.5A"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0036",
+      "target_item_id": "DigiKey_4",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "주변 장치가 POR로 지정되어 있고 코어 크기는 8비트인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1114",
+          "spec_name": "주변 장치",
+          "type": "categorical",
+          "spec_value": "POR"
+        },
+        {
+          "spec_id": "DigiKey_689",
+          "spec_name": "코어 크기",
+          "type": "numerical",
+          "spec_value": "8비트"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0037",
+      "target_item_id": "DigiKey_82",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_774",
+      "question": "비휘발성 메모리를 찾고 있는데, 쓰기 주기 시간 - 워드, 페이지가 5ms인 부품으로 알아봐 주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_149",
+          "spec_name": "메모리 유형",
+          "type": "categorical",
+          "spec_value": "비휘발성"
+        },
+        {
+          "spec_id": "DigiKey_2042",
+          "spec_name": "쓰기 주기 시간 - 워드, 페이지",
+          "type": "numerical",
+          "spec_value": "5ms"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0038",
+      "target_item_id": "TME_MSP430F1121AIRGET",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113635",
+      "question": "Interface로 JTAG을 제공하고 Memory에 256B SRAM을 갖춘 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_375",
+          "spec_name": "Interface",
+          "type": "categorical",
+          "spec_value": "JTAG"
+        },
+        {
+          "spec_id": "TME_3461",
+          "spec_name": "Memory",
+          "type": "numerical",
+          "spec_value": "256B SRAM"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0039",
+      "target_item_id": "TME_SN74LVC2G34DBVR",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113421",
+      "question": "Manufacturer가 TEXAS INSTRUMENTS로 등록된 제품 가운데 Operating temperature가 -40...125°C인 부품으로 구매 후보를 좁히고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2",
+          "spec_name": "Manufacturer",
+          "type": "categorical",
+          "spec_value": "TEXAS INSTRUMENTS"
+        },
+        {
+          "spec_id": "TME_32",
+          "spec_name": "Operating temperature",
+          "type": "numerical",
+          "spec_value": "-40...125°C"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0040",
+      "target_item_id": "DigiKey_175",
+      "vendor_id": "DigiKey_220",
+      "category_id": "DigiKey_696",
+      "question": "DigiKey 프로그래밍 가능 항목이 ‘검증되지 않음’으로 표시되고 LAB/CLB 개수는 80인 부품을 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_2697",
+          "spec_name": "DigiKey 프로그래밍 가능",
+          "type": "categorical",
+          "spec_value": "검증되지 않음"
+        },
+        {
+          "spec_id": "DigiKey_1328",
+          "spec_name": "LAB/CLB 개수",
+          "type": "numerical",
+          "spec_value": "80"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0041",
+      "target_item_id": "TME_CD40106BE",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113427",
+      "question": "Kind of input은 with Schmitt trigger를 만족하고 Number of channels는 hex인 부품을 구매 후보로 살펴보고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_1398",
+          "spec_name": "Kind of input",
+          "type": "categorical",
+          "spec_value": "with Schmitt trigger"
+        },
+        {
+          "spec_id": "TME_383",
+          "spec_name": "Number of channels",
+          "type": "numerical",
+          "spec_value": "hex"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0042",
+      "target_item_id": "DigiKey_80",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_774",
+      "question": "클록 주파수 1 MHz를 지원하고 패키지/케이스가 4-XFBGA인 부품으로 구매 후보를 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_16",
+          "spec_name": "패키지/케이스",
+          "type": "categorical",
+          "spec_value": "4-XFBGA"
+        },
+        {
+          "spec_id": "DigiKey_800",
+          "spec_name": "클록 주파수",
+          "type": "numerical",
+          "spec_value": "1 MHz"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0043",
+      "target_item_id": "DigiKey_111",
+      "vendor_id": "DigiKey_488",
+      "category_id": "DigiKey_691",
+      "question": "심플 리셋/파워온 리셋 유형을 갖추고 작동 온도 범위가 -40°C ~ 105°C(TJ)인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_183",
+          "spec_name": "유형",
+          "type": "categorical",
+          "spec_value": "심플 리셋/파워온 리셋"
+        },
+        {
+          "spec_id": "DigiKey_252",
+          "spec_name": "작동 온도",
+          "type": "numerical",
+          "spec_value": "-40°C ~ 105°C(TJ)"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0044",
+      "target_item_id": "DigiKey_173",
+      "vendor_id": "DigiKey_2134",
+      "category_id": "DigiKey_696",
+      "question": "I/O 개수가 73인 조건을 충족하고 실장 유형은 표면 실장인 부품으로 구매 후보를 살펴보고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_69",
+          "spec_name": "실장 유형",
+          "type": "categorical",
+          "spec_value": "표면 실장"
+        },
+        {
+          "spec_id": "DigiKey_2208",
+          "spec_name": "I/O 개수",
+          "type": "numerical",
+          "spec_value": "73"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0045",
+      "target_item_id": "TME_ATF22V10CQZ-20PU",
+      "vendor_id": "TME_632",
+      "category_id": "TME_113417",
+      "question": "Kind of package가 tube로 지정된 제품을 찾고 있는데, Number of macrocells는 10인 부품으로 부탁드립니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_909",
+          "spec_name": "Kind of package",
+          "type": "categorical",
+          "spec_value": "tube"
+        },
+        {
+          "spec_id": "TME_2364",
+          "spec_name": "Number of macrocells",
+          "type": "numerical",
+          "spec_value": "10"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0046",
+      "target_item_id": "TME_SN74LVC2G17DCKR",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113421",
+      "question": "Family는 74LVC로 지정하고 Number of channels가 2인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2826",
+          "spec_name": "Family",
+          "type": "categorical",
+          "spec_value": "74LVC"
+        },
+        {
+          "spec_id": "TME_383",
+          "spec_name": "Number of channels",
+          "type": "numerical",
+          "spec_value": "2"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0047",
+      "target_item_id": "DigiKey_195",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_700",
+      "question": "아키텍처가 SAR이고 비율 - S/H:ADC가 1:1인 부품을 구매 후보로 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1523",
+          "spec_name": "아키텍처",
+          "type": "categorical",
+          "spec_value": "SAR"
+        },
+        {
+          "spec_id": "DigiKey_1785",
+          "spec_name": "비율 - S/H:ADC",
+          "type": "numerical",
+          "spec_value": "1:1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0048",
+      "target_item_id": "DigiKey_50",
+      "vendor_id": "DigiKey_31",
+      "category_id": "DigiKey_699",
+      "question": "과온 보호 기능을 갖추고 전류 - 출력이 100mA인 부품을 구매 후보로 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_2066",
+          "spec_name": "보호 기능",
+          "type": "categorical",
+          "spec_value": "과온"
+        },
+        {
+          "spec_id": "DigiKey_129",
+          "spec_name": "전류 - 출력",
+          "type": "numerical",
+          "spec_value": "100mA"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0049",
+      "target_item_id": "DigiKey_184",
+      "vendor_id": "DigiKey_568",
+      "category_id": "DigiKey_710",
+      "question": "데이터 전송률 5Mbps를 지원하고 공급 장치 패키지가 8-SO인 부품으로 구매 범위를 좁혀 주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1291",
+          "spec_name": "공급 장치 패키지",
+          "type": "categorical",
+          "spec_value": "8-SO"
+        },
+        {
+          "spec_id": "DigiKey_448",
+          "spec_name": "데이터 전송률",
+          "type": "numerical",
+          "spec_value": "5Mbps"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0050",
+      "target_item_id": "DigiKey_177",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_710",
+      "question": "작동 온도 -40°C ~ 150°C(TJ)를 만족하면서 패키지/케이스가 8-SOIC(0.154\", 3.90mm 너비)인 부품을 구매 후보로 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_16",
+          "spec_name": "패키지/케이스",
+          "type": "categorical",
+          "spec_value": "8-SOIC(0.154\", 3.90mm 너비)"
+        },
+        {
+          "spec_id": "DigiKey_252",
+          "spec_name": "작동 온도",
+          "type": "numerical",
+          "spec_value": "-40°C ~ 150°C(TJ)"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0051",
+      "target_item_id": "TME_TNY277PN",
+      "vendor_id": "TME_86",
+      "category_id": "TME_100220",
+      "question": "THT 실장 방식이 적용되고 주파수(Frequency)가 124...140kHz 범위인 부품으로 구매 후보를 살펴보고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_10",
+          "spec_name": "Mounting",
+          "type": "categorical",
+          "spec_value": "THT"
+        },
+        {
+          "spec_id": "TME_144",
+          "spec_name": "Frequency",
+          "type": "numerical",
+          "spec_value": "124...140kHz"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0052",
+      "target_item_id": "DigiKey_136",
+      "vendor_id": "DigiKey_296",
+      "category_id": "DigiKey_739",
+      "question": "출력 유형을 가변으로 선택할 수 있고 전압 - 출력(최소/고정)이 0.768V인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_41",
+          "spec_name": "출력 유형",
+          "type": "categorical",
+          "spec_value": "가변"
+        },
+        {
+          "spec_id": "DigiKey_1779",
+          "spec_name": "전압 - 출력(최소/고정)",
+          "type": "numerical",
+          "spec_value": "0.768V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0053",
+      "target_item_id": "DigiKey_23",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "전압 - 공급(Vcc/Vdd)이 2.3V ~ 5.5V이고 코어 프로세서가 PIC인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_506",
+          "spec_name": "코어 프로세서",
+          "type": "categorical",
+          "spec_value": "PIC"
+        },
+        {
+          "spec_id": "DigiKey_1112",
+          "spec_name": "전압 - 공급(Vcc/Vdd)",
+          "type": "numerical",
+          "spec_value": "2.3V ~ 5.5V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0054",
+      "target_item_id": "TME_PIC10F220T-I/OT",
+      "vendor_id": "TME_632",
+      "category_id": "TME_100314",
+      "question": "MICROCHIP TECHNOLOGY 제품 중 Operating frequency가 0...8MHz인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2",
+          "spec_name": "Manufacturer",
+          "type": "categorical",
+          "spec_value": "MICROCHIP TECHNOLOGY"
+        },
+        {
+          "spec_id": "TME_1481",
+          "spec_name": "Operating frequency",
+          "type": "numerical",
+          "spec_value": "0...8MHz"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0055",
+      "target_item_id": "TME_INA226AIDGSR",
+      "vendor_id": "TME_77",
+      "category_id": "TME_112843",
+      "question": "Mounting 방식은 SMT여야 하며 Manufacturer standard package가 2500pcs.인 부품으로 구매 후보를 알아보고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_10",
+          "spec_name": "Mounting",
+          "type": "categorical",
+          "spec_value": "SMT"
+        },
+        {
+          "spec_id": "TME_3658",
+          "spec_name": "Manufacturer standard package",
+          "type": "numerical",
+          "spec_value": "2500pcs."
+        }
+      ]
+    },
+    {
+      "test_id": "test_0056",
+      "target_item_id": "DigiKey_64",
+      "vendor_id": "DigiKey_296",
+      "category_id": "DigiKey_699",
+      "question": "출력 구성이 포지티브인 부품 가운데 전압 - 입력(최대)이 5.5V인 제품을 구매 후보로 알아봐 주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_255",
+          "spec_name": "출력 구성",
+          "type": "categorical",
+          "spec_value": "포지티브"
+        },
+        {
+          "spec_id": "DigiKey_573",
+          "spec_name": "전압 - 입력(최대)",
+          "type": "numerical",
+          "spec_value": "5.5V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0057",
+      "target_item_id": "DigiKey_194",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_700",
+      "question": "입력 유형은 단일 엔드로 구성되고 비율 - S/H:ADC가 1:1인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_474",
+          "spec_name": "입력 유형",
+          "type": "categorical",
+          "spec_value": "단일 엔드"
+        },
+        {
+          "spec_id": "DigiKey_1785",
+          "spec_name": "비율 - S/H:ADC",
+          "type": "numerical",
+          "spec_value": "1:1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0058",
+      "target_item_id": "DigiKey_41",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "코어 프로세서가 PIC로 지정된 제품 중 코어 크기 8비트를 갖춘 부품을 알아봐 주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_506",
+          "spec_name": "코어 프로세서",
+          "type": "categorical",
+          "spec_value": "PIC"
+        },
+        {
+          "spec_id": "DigiKey_689",
+          "spec_name": "코어 크기",
+          "type": "numerical",
+          "spec_value": "8비트"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0059",
+      "target_item_id": "TME_MC33078DT",
+      "vendor_id": "TME_35",
+      "category_id": "TME_112843",
+      "question": "Mounting이 SMT인 데다 Operating temperature가 -40...125°C 범위인 부품을 구매 후보로 알아보고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_10",
+          "spec_name": "Mounting",
+          "type": "categorical",
+          "spec_value": "SMT"
+        },
+        {
+          "spec_id": "TME_32",
+          "spec_name": "Operating temperature",
+          "type": "numerical",
+          "spec_value": "-40...125°C"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0060",
+      "target_item_id": "DigiKey_151",
+      "vendor_id": "DigiKey_488",
+      "category_id": "DigiKey_687",
+      "question": "전압 - 입력 오프셋이 300 µV인 제품을 찾고 있습니다. 실장 유형은 표면 실장인 부품으로 부탁드립니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_69",
+          "spec_name": "실장 유형",
+          "type": "categorical",
+          "spec_value": "표면 실장"
+        },
+        {
+          "spec_id": "DigiKey_975",
+          "spec_name": "전압 - 입력 오프셋",
+          "type": "numerical",
+          "spec_value": "300 µV"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0061",
+      "target_item_id": "TME_M24C02-RMN6TP",
+      "vendor_id": "TME_35",
+      "category_id": "TME_100280",
+      "question": "I2C를 인터페이스로 지원하고 메모리는 2kb EEPROM인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_375",
+          "spec_name": "Interface",
+          "type": "categorical",
+          "spec_value": "I2C"
+        },
+        {
+          "spec_id": "TME_3461",
+          "spec_name": "Memory",
+          "type": "numerical",
+          "spec_value": "2kb EEPROM"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0062",
+      "target_item_id": "TME_MCP1624T-I/CHY",
+      "vendor_id": "TME_632",
+      "category_id": "TME_100220",
+      "question": "집적 회로 유형(Type of integrated circuit)이 PMIC인 제품 중 작동 전류(Operating current)가 0.019mA인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_367",
+          "spec_name": "Type of integrated circuit",
+          "type": "categorical",
+          "spec_value": "PMIC"
+        },
+        {
+          "spec_id": "TME_370",
+          "spec_name": "Operating current",
+          "type": "numerical",
+          "spec_value": "0.019mA"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0063",
+      "target_item_id": "DigiKey_186",
+      "vendor_id": "DigiKey_488",
+      "category_id": "DigiKey_704",
+      "question": "실장 유형은 표면 실장으로 지정해 검토 중이며, 작동 온도가 -40°C ~ 125°C(TA)인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_69",
+          "spec_name": "실장 유형",
+          "type": "categorical",
+          "spec_value": "표면 실장"
+        },
+        {
+          "spec_id": "DigiKey_252",
+          "spec_name": "작동 온도",
+          "type": "numerical",
+          "spec_value": "-40°C ~ 125°C(TA)"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0064",
+      "target_item_id": "TME_LNK304GN-TL",
+      "vendor_id": "TME_86",
+      "category_id": "TME_100220",
+      "question": "Topology는 buck으로 구성되고 On-state resistance가 27.6Ω인 부품을 구매 후보로 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2900",
+          "spec_name": "Topology",
+          "type": "categorical",
+          "spec_value": "buck"
+        },
+        {
+          "spec_id": "TME_270",
+          "spec_name": "On-state resistance",
+          "type": "numerical",
+          "spec_value": "27.6Ω"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0065",
+      "target_item_id": "DigiKey_99",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_774",
+      "question": "기술이 EEPROM인 제품 가운데 접근 시간 900 ns 조건을 충족하는 부품을 구매 후보로 살펴보고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_570",
+          "spec_name": "기술",
+          "type": "categorical",
+          "spec_value": "EEPROM"
+        },
+        {
+          "spec_id": "DigiKey_2192",
+          "spec_name": "접근 시간",
+          "type": "numerical",
+          "spec_value": "900 ns"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0066",
+      "target_item_id": "DigiKey_36",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "구매 후보를 살펴보는 중인데, 프로그램 메모리 크기는 2KB(1K x 16)이고 공급 장치 패키지는 14-SOIC인 제품을 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1291",
+          "spec_name": "공급 장치 패키지",
+          "type": "categorical",
+          "spec_value": "14-SOIC"
+        },
+        {
+          "spec_id": "DigiKey_155",
+          "spec_name": "프로그램 메모리 크기",
+          "type": "numerical",
+          "spec_value": "2KB(1K x 16)"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0067",
+      "target_item_id": "DigiKey_24",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "코어 프로세서가 AVR인 제품 가운데 속도 20MHz인 부품을 구매 후보로 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_506",
+          "spec_name": "코어 프로세서",
+          "type": "categorical",
+          "spec_value": "AVR"
+        },
+        {
+          "spec_id": "DigiKey_143",
+          "spec_name": "속도",
+          "type": "numerical",
+          "spec_value": "20MHz"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0068",
+      "target_item_id": "DigiKey_117",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_691",
+      "question": "패키지/케이스는 6-UFDFN 노출형 패드이고 작동 온도 범위는 -40°C ~ 125°C(TJ)인 부품을 구매하고자 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_16",
+          "spec_name": "패키지/케이스",
+          "type": "categorical",
+          "spec_value": "6-UFDFN 노출형 패드"
+        },
+        {
+          "spec_id": "DigiKey_252",
+          "spec_name": "작동 온도",
+          "type": "numerical",
+          "spec_value": "-40°C ~ 125°C(TJ)"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0069",
+      "target_item_id": "DigiKey_149",
+      "vendor_id": "DigiKey_497",
+      "category_id": "DigiKey_687",
+      "question": "AEC-Q100 인증 제품을 찾고 있으며, 전류 - 출력/채널은 30 mA인 부품으로 구매 후보를 좁혀 주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_2700",
+          "spec_name": "인증",
+          "type": "categorical",
+          "spec_value": "AEC-Q100"
+        },
+        {
+          "spec_id": "DigiKey_2115",
+          "spec_name": "전류 - 출력/채널",
+          "type": "numerical",
+          "spec_value": "30 mA"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0070",
+      "target_item_id": "TME_STM32G431KBT6",
+      "vendor_id": "TME_35",
+      "category_id": "TME_112866",
+      "question": "Kind of architecture가 Cortex M4인 제품을 찾고 있으며, Supply voltage는 1.71...3.6V DC 범위여야 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2408",
+          "spec_name": "Kind of architecture",
+          "type": "categorical",
+          "spec_value": "Cortex M4"
+        },
+        {
+          "spec_id": "TME_98",
+          "spec_name": "Supply voltage",
+          "type": "numerical",
+          "spec_value": "1.71...3.6V DC"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0071",
+      "target_item_id": "TME_SN74LVC1G17DCKR",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113421",
+      "question": "Operating temperature가 -40...125°C인 조건을 충족하고 Manufacturer가 TEXAS INSTRUMENTS인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2",
+          "spec_name": "Manufacturer",
+          "type": "categorical",
+          "spec_value": "TEXAS INSTRUMENTS"
+        },
+        {
+          "spec_id": "TME_32",
+          "spec_name": "Operating temperature",
+          "type": "numerical",
+          "spec_value": "-40...125°C"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0072",
+      "target_item_id": "DigiKey_52",
+      "vendor_id": "DigiKey_31",
+      "category_id": "DigiKey_699",
+      "question": "출력 구성이 포지티브인 제품 중 PSRR이 68dB ~ 54dB(100Hz ~ 10kHz)인 부품을 구매 후보로 살펴보고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_255",
+          "spec_name": "출력 구성",
+          "type": "categorical",
+          "spec_value": "포지티브"
+        },
+        {
+          "spec_id": "DigiKey_2064",
+          "spec_name": "PSRR",
+          "type": "numerical",
+          "spec_value": "68dB ~ 54dB(100Hz ~ 10kHz)"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0073",
+      "target_item_id": "TME_MSP430F2002IRSAT",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113635",
+      "question": "Brown Out Reset (BOR) 기능이 Integrated circuit features에 포함되며 Number of 16bit timers가 1인 부품을 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_804",
+          "spec_name": "Integrated circuit features",
+          "type": "categorical",
+          "spec_value": "Brown Out Reset (BOR)"
+        },
+        {
+          "spec_id": "TME_790",
+          "spec_name": "Number of 16bit timers",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0074",
+      "target_item_id": "TME_TMS320F28335PGF",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113635",
+      "question": "Memory가 256kB FLASH인 제품 중 Type of integrated circuit이 Digital Signal Processor인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_367",
+          "spec_name": "Type of integrated circuit",
+          "type": "categorical",
+          "spec_value": "Digital Signal Processor"
+        },
+        {
+          "spec_id": "TME_3461",
+          "spec_name": "Memory",
+          "type": "numerical",
+          "spec_value": "256kB FLASH"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0075",
+      "target_item_id": "TME_PIC16F628A-I/P",
+      "vendor_id": "TME_632",
+      "category_id": "TME_100314",
+      "question": "Mounting 방식은 THT를 원하며, Number of comparators가 2인 부품을 구매 후보로 알아보고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_10",
+          "spec_name": "Mounting",
+          "type": "categorical",
+          "spec_value": "THT"
+        },
+        {
+          "spec_id": "TME_403",
+          "spec_name": "Number of comparators",
+          "type": "numerical",
+          "spec_value": "2"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0076",
+      "target_item_id": "DigiKey_187",
+      "vendor_id": "DigiKey_488",
+      "category_id": "DigiKey_704",
+      "question": "논리 유형은 버퍼로 하고 소자당 비트 수는 1인 부품으로 구매 범위를 좁혀 주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_247",
+          "spec_name": "논리 유형",
+          "type": "categorical",
+          "spec_value": "버퍼"
+        },
+        {
+          "spec_id": "DigiKey_547",
+          "spec_name": "소자당 비트 수",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0077",
+      "target_item_id": "DigiKey_84",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_774",
+      "question": "클록 주파수 100 kHz를 지원하며 실장 유형은 표면 실장인 부품을 구매 대상으로 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_69",
+          "spec_name": "실장 유형",
+          "type": "categorical",
+          "spec_value": "표면 실장"
+        },
+        {
+          "spec_id": "DigiKey_800",
+          "spec_name": "클록 주파수",
+          "type": "numerical",
+          "spec_value": "100 kHz"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0078",
+      "target_item_id": "DigiKey_190",
+      "vendor_id": "DigiKey_1727",
+      "category_id": "DigiKey_704",
+      "question": "공급 장치 패키지가 5-TSSOP이고 전압 - 공급 범위가 1.65V ~ 5.5V에 해당하는 부품으로 견적을 요청합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1291",
+          "spec_name": "공급 장치 패키지",
+          "type": "categorical",
+          "spec_value": "5-TSSOP"
+        },
+        {
+          "spec_id": "DigiKey_276",
+          "spec_name": "전압 - 공급",
+          "type": "numerical",
+          "spec_value": "1.65V ~ 5.5V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0079",
+      "target_item_id": "DigiKey_182",
+      "vendor_id": "DigiKey_488",
+      "category_id": "DigiKey_710",
+      "question": "자동차 등급을 충족하고 구동기/수신기 개수가 1/1인 부품을 구매 후보로 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1977",
+          "spec_name": "등급",
+          "type": "categorical",
+          "spec_value": "자동차"
+        },
+        {
+          "spec_id": "DigiKey_404",
+          "spec_name": "구동기/수신기 개수",
+          "type": "numerical",
+          "spec_value": "1/1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0080",
+      "target_item_id": "DigiKey_108",
+      "vendor_id": "DigiKey_31",
+      "category_id": "DigiKey_691",
+      "question": "모니터링되는 전압 개수가 1이며 리셋은 엑티브 로우(Active Low)로 동작하는 부품을 구매 후보로 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_249",
+          "spec_name": "리셋",
+          "type": "categorical",
+          "spec_value": "엑티브 로우(Active Low)"
+        },
+        {
+          "spec_id": "DigiKey_581",
+          "spec_name": "모니터링되는 전압 개수",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0081",
+      "target_item_id": "DigiKey_137",
+      "vendor_id": "DigiKey_296",
+      "category_id": "DigiKey_739",
+      "question": "강압 기능을 갖춘 제품 중 출력 개수가 1인 부품을 구매 후보로 알아봐 주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_110",
+          "spec_name": "기능",
+          "type": "categorical",
+          "spec_value": "강압"
+        },
+        {
+          "spec_id": "DigiKey_87",
+          "spec_name": "출력 개수",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0082",
+      "target_item_id": "DigiKey_37",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "AVR 코어 프로세서를 사용하고 프로그램 메모리 크기가 4KB(2K x 16)인 부품을 구매 대상으로 검토하고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_506",
+          "spec_name": "코어 프로세서",
+          "type": "categorical",
+          "spec_value": "AVR"
+        },
+        {
+          "spec_id": "DigiKey_155",
+          "spec_name": "프로그램 메모리 크기",
+          "type": "numerical",
+          "spec_value": "4KB(2K x 16)"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0083",
+      "target_item_id": "TME_TNY266PN",
+      "vendor_id": "TME_86",
+      "category_id": "TME_100220",
+      "question": "AC/DC switcher 유형의 집적 회로를 찾고 있으며, 전력(Power)은 10W인 제품으로 부탁드립니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2613",
+          "spec_name": "Kind of integrated circuit",
+          "type": "categorical",
+          "spec_value": "AC/DC switcher"
+        },
+        {
+          "spec_id": "TME_36",
+          "spec_name": "Power",
+          "type": "numerical",
+          "spec_value": "10W"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0084",
+      "target_item_id": "DigiKey_88",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_774",
+      "question": "접근 시간이 550 ns인 조건에 맞춰, 공급 장치 패키지 형태가 8-TSSOP인 부품을 구매 후보로 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1291",
+          "spec_name": "공급 장치 패키지",
+          "type": "categorical",
+          "spec_value": "8-TSSOP"
+        },
+        {
+          "spec_id": "DigiKey_2192",
+          "spec_name": "접근 시간",
+          "type": "numerical",
+          "spec_value": "550 ns"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0085",
+      "target_item_id": "TME_LM358ADT",
+      "vendor_id": "TME_35",
+      "category_id": "TME_112843",
+      "question": "Type of integrated circuit은 operational amplifier로 지정하고, Bandwidth 1.1MHz 조건을 충족하는 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_367",
+          "spec_name": "Type of integrated circuit",
+          "type": "categorical",
+          "spec_value": "operational amplifier"
+        },
+        {
+          "spec_id": "TME_397",
+          "spec_name": "Bandwidth",
+          "type": "numerical",
+          "spec_value": "1.1MHz"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0086",
+      "target_item_id": "TME_XC9536XL10VQG44",
+      "vendor_id": "TME_94",
+      "category_id": "TME_113417",
+      "question": "AMD XILINX를 Manufacturer로 하는 제품을 검토 중인데, Number of gates는 800인 부품으로 부탁드립니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2",
+          "spec_name": "Manufacturer",
+          "type": "categorical",
+          "spec_value": "AMD XILINX"
+        },
+        {
+          "spec_id": "TME_3024",
+          "spec_name": "Number of gates",
+          "type": "numerical",
+          "spec_value": "800"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0087",
+      "target_item_id": "TME_M24C64-WMN6TP",
+      "vendor_id": "TME_35",
+      "category_id": "TME_100280",
+      "question": "Case는 SO8이어야 하고 Operating voltage는 2.5...5.5V인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_35",
+          "spec_name": "Case",
+          "type": "categorical",
+          "spec_value": "SO8"
+        },
+        {
+          "spec_id": "TME_120",
+          "spec_name": "Operating voltage",
+          "type": "numerical",
+          "spec_value": "2.5...5.5V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0088",
+      "target_item_id": "TME_PIC16F15214-I/P",
+      "vendor_id": "TME_632",
+      "category_id": "TME_100314",
+      "question": "Kind of architecture가 Harvard 8bit인 구성을 찾고 있으며, Number of 8bit timers는 1인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2408",
+          "spec_name": "Kind of architecture",
+          "type": "categorical",
+          "spec_value": "Harvard 8bit"
+        },
+        {
+          "spec_id": "TME_794",
+          "spec_name": "Number of 8bit timers",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0089",
+      "target_item_id": "TME_M24512-RMN6TP",
+      "vendor_id": "TME_35",
+      "category_id": "TME_100280",
+      "question": "메모리 종류는 EEPROM으로, 메모리 구성은 64kx8bit인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_405",
+          "spec_name": "Kind of memory",
+          "type": "categorical",
+          "spec_value": "EEPROM"
+        },
+        {
+          "spec_id": "TME_407",
+          "spec_name": "Memory organisation",
+          "type": "numerical",
+          "spec_value": "64kx8bit"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0090",
+      "target_item_id": "DigiKey_139",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_739",
+      "question": "동기식 정류기가 있는 제품 중 전압 - 출력(최소/고정)이 3.3V인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1320",
+          "spec_name": "동기식 정류기",
+          "type": "categorical",
+          "spec_value": "있음"
+        },
+        {
+          "spec_id": "DigiKey_1779",
+          "spec_name": "전압 - 출력(최소/고정)",
+          "type": "numerical",
+          "spec_value": "3.3V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0091",
+      "target_item_id": "TME_LM258DR",
+      "vendor_id": "TME_77",
+      "category_id": "TME_112843",
+      "question": "Bandwidth가 0.7MHz이고 포장 형태(Kind of package)는 reel인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_909",
+          "spec_name": "Kind of package",
+          "type": "categorical",
+          "spec_value": "reel"
+        },
+        {
+          "spec_id": "TME_397",
+          "spec_name": "Bandwidth",
+          "type": "numerical",
+          "spec_value": "0.7MHz"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0092",
+      "target_item_id": "TME_74HCT14D.653",
+      "vendor_id": "TME_1241",
+      "category_id": "TME_113427",
+      "question": "Case는 SO14로 된 제품을 찾고 있으며, Number of channels는 hex인 부품으로 구매 후보를 좁히고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_35",
+          "spec_name": "Case",
+          "type": "categorical",
+          "spec_value": "SO14"
+        },
+        {
+          "spec_id": "TME_383",
+          "spec_name": "Number of channels",
+          "type": "numerical",
+          "spec_value": "hex"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0093",
+      "target_item_id": "DigiKey_167",
+      "vendor_id": "DigiKey_2134",
+      "category_id": "DigiKey_696",
+      "question": "144-LQFP 패키지/케이스를 사용하면서 총 RAM 비트가 125829인 부품을 구매 후보로 검토하고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_16",
+          "spec_name": "패키지/케이스",
+          "type": "categorical",
+          "spec_value": "144-LQFP"
+        },
+        {
+          "spec_id": "DigiKey_1329",
+          "spec_name": "총 RAM 비트",
+          "type": "numerical",
+          "spec_value": "125829"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0094",
+      "target_item_id": "DigiKey_29",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "DigiKey 프로그래밍 가능 항목이 ‘검증됨’으로 확인되고 작동 온도 범위가 -40°C ~ 105°C(TA)인 부품을 구매 후보로 찾아주세요.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_2697",
+          "spec_name": "DigiKey 프로그래밍 가능",
+          "type": "categorical",
+          "spec_value": "검증됨"
+        },
+        {
+          "spec_id": "DigiKey_252",
+          "spec_name": "작동 온도",
+          "type": "numerical",
+          "spec_value": "-40°C ~ 105°C(TA)"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0095",
+      "target_item_id": "DigiKey_118",
+      "vendor_id": "DigiKey_31",
+      "category_id": "DigiKey_691",
+      "question": "DigiKey 프로그래밍 가능 항목이 ‘검증되지 않음’으로 표시되며 리셋 타임아웃은 140ms 최소인 부품을 구매하고 싶습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_2697",
+          "spec_name": "DigiKey 프로그래밍 가능",
+          "type": "categorical",
+          "spec_value": "검증되지 않음"
+        },
+        {
+          "spec_id": "DigiKey_582",
+          "spec_name": "리셋 타임아웃",
+          "type": "numerical",
+          "spec_value": "140ms 최소"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0096",
+      "target_item_id": "TME_SN74LVC1G07DBVR",
+      "vendor_id": "TME_77",
+      "category_id": "TME_113421",
+      "question": "구매 검토용으로 Manufacturer가 TEXAS INSTRUMENTS인 제품을 찾고 있습니다. Operating temperature는 -40...125°C인 부품으로 부탁드립니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_2",
+          "spec_name": "Manufacturer",
+          "type": "categorical",
+          "spec_value": "TEXAS INSTRUMENTS"
+        },
+        {
+          "spec_id": "TME_32",
+          "spec_name": "Operating temperature",
+          "type": "numerical",
+          "spec_value": "-40...125°C"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0097",
+      "target_item_id": "DigiKey_162",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_687",
+      "question": "패키지/케이스가 SC-74A인 부품을 찾고 있는데, 전압 - 범위(최대)는 6 V인 제품으로 부탁드립니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_16",
+          "spec_name": "패키지/케이스",
+          "type": "categorical",
+          "spec_value": "SC-74A"
+        },
+        {
+          "spec_id": "DigiKey_2610",
+          "spec_name": "전압 - 범위(최대)",
+          "type": "numerical",
+          "spec_value": "6 V"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0098",
+      "target_item_id": "TME_LF33CDT-TR",
+      "vendor_id": "TME_35",
+      "category_id": "TME_112880",
+      "question": "Tolerance가 ±2%인 조건을 우선하며, Kind of package는 reel인 부품으로 구매를 검토하고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "TME_909",
+          "spec_name": "Kind of package",
+          "type": "categorical",
+          "spec_value": "reel"
+        },
+        {
+          "spec_id": "TME_39",
+          "spec_name": "Tolerance",
+          "type": "numerical",
+          "spec_value": "±2%"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0099",
+      "target_item_id": "DigiKey_138",
+      "vendor_id": "DigiKey_31",
+      "category_id": "DigiKey_739",
+      "question": "벅 방식의 토폴로지를 갖추고 출력 개수가 1인 부품을 구매하려고 합니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1098",
+          "spec_name": "토폴로지",
+          "type": "categorical",
+          "spec_value": "벅"
+        },
+        {
+          "spec_id": "DigiKey_87",
+          "spec_name": "출력 개수",
+          "type": "numerical",
+          "spec_value": "1"
+        }
+      ]
+    },
+    {
+      "test_id": "test_0100",
+      "target_item_id": "DigiKey_34",
+      "vendor_id": "DigiKey_150",
+      "category_id": "DigiKey_685",
+      "question": "주변 장치로 브라운아웃 감지/리셋을 갖추고 속도가 16MHz인 부품을 구매 후보로 찾고 있습니다.",
+      "used_specs": [
+        {
+          "spec_id": "DigiKey_1114",
+          "spec_name": "주변 장치",
+          "type": "categorical",
+          "spec_value": "브라운아웃 감지/리셋"
+        },
+        {
+          "spec_id": "DigiKey_143",
+          "spec_name": "속도",
+          "type": "numerical",
+          "spec_value": "16MHz"
+        }
+      ]
+    }
+  ]
+}

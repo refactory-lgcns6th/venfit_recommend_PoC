@@ -1,0 +1,7 @@
+﻿*
+!*/
+!*.py
+!*.json
+!*.md
+!requirements.txt
+!.gitignore

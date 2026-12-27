@@ -1,0 +1,4 @@
+{
+  "default_model": "gpt-6-luna",
+  "system": "Normalize this single SPEC value using the supplied schema unit policy.\nReturn one JSON object only with this shape:\n{\"name\":\"...\",\"source_spec_id\":null,\"raw_value\":\"original unchanged value\",\"normalized_value\":null,\"canonical_unit\":null,\"unit_assignments\":[],\"conversion_applied\":false,\"review_required\":false,\"review_notes\":[]}\nUse only the schema's declared canonical unit and conversion rule. Convert only components with the same physical quantity; preserve component numbers and units otherwise. Never invent a conversion basis. If the policy is absent, ambiguous, or conflicts with the value, keep normalized_value null and set review_required true. Always preserve raw_value exactly."
+}

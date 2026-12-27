@@ -1,0 +1,1 @@
+"""OpenAI embedding agent."""

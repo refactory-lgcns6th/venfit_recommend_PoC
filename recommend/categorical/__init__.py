@@ -1,0 +1,1 @@
+"""Categorical spec candidate retrieval."""

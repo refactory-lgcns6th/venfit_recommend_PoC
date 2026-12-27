@@ -1,0 +1,842 @@
+[
+  {
+    "spec_id": "DigiKey_2697",
+    "spec_name": "DigiKey 프로그래밍 가능",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_506",
+    "spec_name": "코어 프로세서",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_689",
+    "spec_name": "코어 크기",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_143",
+    "spec_name": "속도",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1113",
+    "spec_name": "연결",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_1114",
+    "spec_name": "주변 장치",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_2208",
+    "spec_name": "I/O 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_155",
+    "spec_name": "프로그램 메모리 크기",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_290",
+    "spec_name": "프로그램 메모리 유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_291",
+    "spec_name": "EEPROM 크기",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_156",
+    "spec_name": "RAM 크기",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1112",
+    "spec_name": "전압 - 공급(Vcc/Vdd)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_519",
+    "spec_name": "데이터 컨버터",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_283",
+    "spec_name": "발진기 유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_252",
+    "spec_name": "작동 온도",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_69",
+    "spec_name": "실장 유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_1291",
+    "spec_name": "공급 장치 패키지",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_16",
+    "spec_name": "패키지/케이스",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_1977",
+    "spec_name": "등급",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_2700",
+    "spec_name": "인증",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_255",
+    "spec_name": "출력 구성",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_41",
+    "spec_name": "출력 유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_1065",
+    "spec_name": "조정기 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_573",
+    "spec_name": "전압 - 입력(최대)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1779",
+    "spec_name": "전압 - 출력(최소/고정)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1429",
+    "spec_name": "전압 - 출력(최대)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_2065",
+    "spec_name": "전압 드롭아웃(최대)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_129",
+    "spec_name": "전류 - 출력",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_477",
+    "spec_name": "전류 - 정동작(Iq)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_2064",
+    "spec_name": "PSRR",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1880",
+    "spec_name": "제어 기능",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_2066",
+    "spec_name": "보호 기능",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_2196",
+    "spec_name": "전류 - 공급(최대)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_149",
+    "spec_name": "메모리 유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_961",
+    "spec_name": "메모리 형식",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_570",
+    "spec_name": "기술",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_142",
+    "spec_name": "메모리 크기",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_2689",
+    "spec_name": "메모리 구성",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_2043",
+    "spec_name": "메모리 인터페이스",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_800",
+    "spec_name": "클록 주파수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_2042",
+    "spec_name": "쓰기 주기 시간 - 워드, 페이지",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_276",
+    "spec_name": "전압 - 공급",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_2192",
+    "spec_name": "접근 시간",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_183",
+    "spec_name": "유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_581",
+    "spec_name": "모니터링되는 전압 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_846",
+    "spec_name": "전압 - 임계값",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_71",
+    "spec_name": "출력",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_249",
+    "spec_name": "리셋",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_582",
+    "spec_name": "리셋 타임아웃",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_110",
+    "spec_name": "기능",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_1098",
+    "spec_name": "토폴로지",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_87",
+    "spec_name": "출력 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1471",
+    "spec_name": "전압 - 입력(최소)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_384",
+    "spec_name": "주파수 - 스위칭",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1320",
+    "spec_name": "동기식 정류기",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_161",
+    "spec_name": "증폭기 유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_2094",
+    "spec_name": "회로 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_511",
+    "spec_name": "슬루율",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_658",
+    "spec_name": "이득 대역폭 곱",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_974",
+    "spec_name": "전류 - 입력 바이어스",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_975",
+    "spec_name": "전압 - 입력 오프셋",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_449",
+    "spec_name": "전류 - 공급",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_2115",
+    "spec_name": "전류 - 출력/채널",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_2609",
+    "spec_name": "전압 - 범위(최소)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_2610",
+    "spec_name": "전압 - 범위(최대)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1328",
+    "spec_name": "LAB/CLB 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_457",
+    "spec_name": "논리 소자/셀 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1329",
+    "spec_name": "총 RAM 비트",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_151",
+    "spec_name": "게이트 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_578",
+    "spec_name": "프로토콜",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_404",
+    "spec_name": "구동기/수신기 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1684",
+    "spec_name": "이중",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_1683",
+    "spec_name": "수신기 히스테리시스",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_448",
+    "spec_name": "데이터 전송률",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_247",
+    "spec_name": "논리 유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_105",
+    "spec_name": "소자 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_547",
+    "spec_name": "소자당 비트 수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_474",
+    "spec_name": "입력 유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_592",
+    "spec_name": "전류 - 출력 High, Low",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_153",
+    "spec_name": "비트 수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_348",
+    "spec_name": "샘플링 속도(초당)",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_667",
+    "spec_name": "입력 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_243",
+    "spec_name": "데이터 인터페이스",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_207",
+    "spec_name": "구성",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_1785",
+    "spec_name": "비율 - S/H:ADC",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_2198",
+    "spec_name": "A/D 컨버터 개수",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_1523",
+    "spec_name": "아키텍처",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_245",
+    "spec_name": "레퍼런스 유형",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "DigiKey_346",
+    "spec_name": "전압 - 공급, 아날로그",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_347",
+    "spec_name": "전압 - 공급, 디지털",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "DigiKey_5",
+    "spec_name": "특징",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2",
+    "spec_name": "Manufacturer",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_367",
+    "spec_name": "Type of integrated circuit",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2411",
+    "spec_name": "Program memory",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_409",
+    "spec_name": "Clock frequency",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_375",
+    "spec_name": "Interface",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_98",
+    "spec_name": "Supply voltage",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_10",
+    "spec_name": "Mounting",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_35",
+    "spec_name": "Case",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_804",
+    "spec_name": "Integrated circuit features",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_789",
+    "spec_name": "Number of inputs/outputs",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_794",
+    "spec_name": "Number of 8bit timers",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_790",
+    "spec_name": "Number of 16bit timers",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2408",
+    "spec_name": "Kind of architecture",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2826",
+    "spec_name": "Family",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2946",
+    "spec_name": "Number of capacitive channels",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_909",
+    "spec_name": "Kind of package",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_3461",
+    "spec_name": "Memory",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_32",
+    "spec_name": "Operating temperature",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_403",
+    "spec_name": "Number of comparators",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_31",
+    "spec_name": "Terminal pitch",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_1481",
+    "spec_name": "Operating frequency",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_3219",
+    "spec_name": "Built-in generator",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_3658",
+    "spec_name": "Manufacturer standard package",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_3437",
+    "spec_name": "Kind of core",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_792",
+    "spec_name": "Number of 10bit A/D converters",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2390",
+    "spec_name": "Manufacturer series",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_624",
+    "spec_name": "Input voltage",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_402",
+    "spec_name": "Quiescent current",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2572",
+    "spec_name": "Kind of voltage regulator",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2633",
+    "spec_name": "Heatsink thickness",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_383",
+    "spec_name": "Number of channels",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2911",
+    "spec_name": "Number of output compare channels",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2912",
+    "spec_name": "Number of input capture channels",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_366",
+    "spec_name": "Voltage drop",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_365",
+    "spec_name": "Output current",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_364",
+    "spec_name": "Output voltage",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_793",
+    "spec_name": "Number of PWM channels",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_39",
+    "spec_name": "Tolerance",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2900",
+    "spec_name": "Topology",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_3025",
+    "spec_name": "Input offset current",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_3175",
+    "spec_name": "Voltage supply range",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_3122",
+    "spec_name": "Input bias current",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_96",
+    "spec_name": "DC supply current",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_144",
+    "spec_name": "Frequency",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_243",
+    "spec_name": "Breakdown voltage",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_270",
+    "spec_name": "On-state resistance",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_397",
+    "spec_name": "Bandwidth",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_404",
+    "spec_name": "Input offset voltage",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_632",
+    "spec_name": "Efficiency",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2388",
+    "spec_name": "Slew rate",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2613",
+    "spec_name": "Kind of integrated circuit",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_1815",
+    "spec_name": "Duty cycle factor",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_511",
+    "spec_name": "Application",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_120",
+    "spec_name": "Operating voltage",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_797",
+    "spec_name": "Number of 12bit A/D converters",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_798",
+    "spec_name": "Number of 32bit timers",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_1605",
+    "spec_name": "Related items",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2170",
+    "spec_name": "Max number of cycles",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2915",
+    "spec_name": "Number of 12bit D/A converters",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_3111",
+    "spec_name": "Kind of interface",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_36",
+    "spec_name": "Power",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_370",
+    "spec_name": "Operating current",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_405",
+    "spec_name": "Kind of memory",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_407",
+    "spec_name": "Memory organisation",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_408",
+    "spec_name": "Access time",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_2428",
+    "spec_name": "Kind of gate",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2611",
+    "spec_name": "Technology",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2947",
+    "spec_name": "Number of 16bit A/D converters",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_3024",
+    "spec_name": "Number of gates",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_3204",
+    "spec_name": "Part status",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_58",
+    "spec_name": "Number of inputs",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_63",
+    "spec_name": "Number of outputs",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_428",
+    "spec_name": "Delay time",
+    "type": "numerical"
+  },
+  {
+    "spec_id": "TME_429",
+    "spec_name": "Kind of output",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_1398",
+    "spec_name": "Kind of input",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2131",
+    "spec_name": "Communictions protocol",
+    "type": "categorical"
+  },
+  {
+    "spec_id": "TME_2364",
+    "spec_name": "Number of macrocells",
+    "type": "numerical"
+  }
+]

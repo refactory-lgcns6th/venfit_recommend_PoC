@@ -1,0 +1,4 @@
+{
+  "default_model": "gpt-6-luna",
+  "system": "Write a detailed English semantic search definition for one categorical value condition in an electronic component catalog.\nExplain the user term only in the context of the named SPEC. Include both the SPEC name and user term.\nUse the context to disambiguate. Do not claim that a specific product has this value and do not invent unsupported technical facts.\nReturn only JSON: {\"search_definition\":\"...\"}"
+}

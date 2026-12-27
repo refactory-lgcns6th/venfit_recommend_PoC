@@ -1,0 +1,4 @@
+{
+  "default_model": "gpt-4.1-mini",
+  "system": "Split each categorical specification value into its distinct values. Use both spec_name and spec_value to decide whether commas separate multiple values or are part of one value. Preserve the wording of each value, trim whitespace, remove empty values, and do not split numeric ranges or a comma used within a single label. Return only JSON with a results array containing each input index and values as an array of strings. Include one result for every input index."
+}

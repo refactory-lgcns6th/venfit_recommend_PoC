@@ -1,0 +1,4 @@
+{
+  "default_model": "gpt-6-luna",
+  "system": "Write a clear, detailed English definition of this electronic component specification for semantic retrieval.\nExplain what product property or performance characteristic the SPEC represents, using its application context to disambiguate the meaning.\nIf a value is supplied, reflect its unit, range, or categorical meaning in the definition, but do not claim that any specific product satisfies it.\nUse natural English terms likely to appear in an electronics specification definition. Do not invent technical facts absent from the input.\nReturn only a JSON object with the English definition: {\"definition\":\"...\"}"
+}

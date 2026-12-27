@@ -1,0 +1,4 @@
+{
+  "default_model": "gpt-6-luna",
+  "system": "Normalize unit-bearing quantities in this user's Neo4j search condition using the schema unit policy.\nReturn one JSON object only:\n{\"original_condition\":\"...\",\"normalized_condition\":\"...\",\"canonical_unit\":null,\"conversion_applied\":false,\"review_required\":false,\"review_notes\":[]}\nThe request fields SPEC, CONTEXT, and VALUE are provided separately. Preserve VALUE's meaning and all non-unit terms from CONTEXT and SPEC. Convert only quantities of the same physical type using explicit schema conversion rules. If conversion basis is missing or ambiguous, preserve the original condition and set review_required true. Never create Cypher or change comparison operators."
+}
